@@ -1,0 +1,7 @@
+drwxr-xr-x   - Hp supergroup          0 2026-12-10 02:22 /user/bigdata/us_accidents/processed
+drwxr-xr-x   - Hp supergroup          0 2026-12-10 02:35 /user/bigdata/us_accidents/raw
+-rw-r--r--   1 Hp supergroup      2.8 G 2026-12-10 02:35 /user/bigdata/us_accidents/raw/US_Accidents_March23.csv
+drwxr-xr-x   - Hp supergroup          0 2026-12-10 02:22 /user/bigdata/us_accidents/results
+drwxr-xr-x   - Hp supergroup          0 2026-12-10 02:22 /user/bigdata/us_accidents/results/mapreduce
+drwxr-xr-x   - Hp supergroup          0 2026-12-10 02:22 /user/bigdata/us_accidents/results/models
+drwxr-xr-x   - Hp supergroup          0 2026-12-10 02:22 /user/bigdata/us_accidents/results/spark
