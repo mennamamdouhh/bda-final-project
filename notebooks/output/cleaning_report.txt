@@ -1,0 +1,405 @@
+
+==========================================================================================
+STEP 1: DATASET OVERVIEW (RAW DATA)
+==========================================================================================
+Input file          : hdfs://localhost:9000/user/bigdata/us_accidents/raw/US_Accidents_March23.csv
+Raw rows            : 7,728,394
+Raw columns         : 46
+
+Column names and data types:
+               column      type
+                   ID    string
+               Source    string
+             Severity       int
+           Start_Time timestamp
+             End_Time timestamp
+            Start_Lat    double
+            Start_Lng    double
+              End_Lat    double
+              End_Lng    double
+          Distance_mi    double
+          Description    string
+               Street    string
+                 City    string
+               County    string
+                State    string
+              Zipcode    string
+              Country    string
+             Timezone    string
+         Airport_Code    string
+    Weather_Timestamp timestamp
+        Temperature_F    double
+         Wind_Chill_F    double
+         Humidity_pct    double
+          Pressure_in    double
+        Visibility_mi    double
+       Wind_Direction    string
+       Wind_Speed_mph    double
+     Precipitation_in    double
+    Weather_Condition    string
+              Amenity   boolean
+                 Bump   boolean
+             Crossing   boolean
+             Give_Way   boolean
+             Junction   boolean
+              No_Exit   boolean
+              Railway   boolean
+           Roundabout   boolean
+              Station   boolean
+                 Stop   boolean
+      Traffic_Calming   boolean
+       Traffic_Signal   boolean
+         Turning_Loop   boolean
+       Sunrise_Sunset    string
+       Civil_Twilight    string
+    Nautical_Twilight    string
+Astronomical_Twilight    string
+
+First 3 records (transposed):
+                                                                                                           0                                                   1                                                                            2
+ID                                                                                                       A-1                                                 A-2                                                                          A-3
+Source                                                                                               Source2                                             Source2                                                                      Source2
+Severity                                                                                                   3                                                   2                                                                            2
+Start_Time                                                                               2016-02-08 05:46:00                                 2016-02-08 06:07:59                                                          2016-02-08 06:49:27
+End_Time                                                                                 2016-02-08 11:00:00                                 2016-02-08 06:37:59                                                          2016-02-08 07:19:27
+Start_Lat                                                                                          39.865147                                           39.928059                                                                    39.063148
+Start_Lng                                                                                         -84.058723                                          -82.831184                                                                   -84.032608
+End_Lat                                                                                                  NaN                                                 NaN                                                                          NaN
+End_Lng                                                                                                  NaN                                                 NaN                                                                          NaN
+Distance_mi                                                                                             0.01                                                0.01                                                                         0.01
+Description            Right lane blocked due to accident on I-70 Eastbound at Exit 41 OH-235 State Route 4.  Accident on Brice Rd at Tussing Rd. Expect delays.  Accident on OH-32 State Route 32 Westbound at Dela Palma Rd. Expect delays.
+Street                                                                                                I-70 E                                            Brice Rd                                                               State Route 32
+City                                                                                                  Dayton                                        Reynoldsburg                                                                 Williamsburg
+County                                                                                            Montgomery                                            Franklin                                                                     Clermont
+State                                                                                                     OH                                                  OH                                                                           OH
+Zipcode                                                                                                45424                                          43068-3402                                                                        45176
+Country                                                                                                   US                                                  US                                                                           US
+Timezone                                                                                          US/Eastern                                          US/Eastern                                                                   US/Eastern
+Airport_Code                                                                                            KFFO                                                KCMH                                                                         KI69
+Weather_Timestamp                                                                        2016-02-08 05:58:00                                 2016-02-08 05:51:00                                                          2016-02-08 06:56:00
+Temperature_F                                                                                           36.9                                                37.9                                                                         36.0
+Wind_Chill_F                                                                                             NaN                                                 NaN                                                                         33.3
+Humidity_pct                                                                                            91.0                                               100.0                                                                        100.0
+Pressure_in                                                                                            29.68                                               29.65                                                                        29.67
+Visibility_mi                                                                                           10.0                                                10.0                                                                         10.0
+Wind_Direction                                                                                          Calm                                                Calm                                                                           SW
+Wind_Speed_mph                                                                                           NaN                                                 NaN                                                                          3.5
+Precipitation_in                                                                                        0.02                                                 0.0                                                                          NaN
+Weather_Condition                                                                                 Light Rain                                          Light Rain                                                                     Overcast
+Amenity                                                                                                False                                               False                                                                        False
+Bump                                                                                                   False                                               False                                                                        False
+Crossing                                                                                               False                                               False                                                                        False
+Give_Way                                                                                               False                                               False                                                                        False
+Junction                                                                                               False                                               False                                                                        False
+No_Exit                                                                                                False                                               False                                                                        False
+Railway                                                                                                False                                               False                                                                        False
+Roundabout                                                                                             False                                               False                                                                        False
+Station                                                                                                False                                               False                                                                        False
+Stop                                                                                                   False                                               False                                                                        False
+Traffic_Calming                                                                                        False                                               False                                                                        False
+Traffic_Signal                                                                                         False                                               False                                                                         True
+Turning_Loop                                                                                           False                                               False                                                                        False
+Sunrise_Sunset                                                                                         Night                                               Night                                                                        Night
+Civil_Twilight                                                                                         Night                                               Night                                                                        Night
+Nautical_Twilight                                                                                      Night                                               Night                                                                          Day
+Astronomical_Twilight                                                                                  Night                                                 Day                                                                          Day
+
+==========================================================================================
+STEP 2: DATA TYPES & STANDARDIZATION (INCONSISTENCIES)
+==========================================================================================
+Distinct values per text column (before -> after standardization):
+           column  before  after
+            State      49     49
+             City   13679  13623
+           County    1871   1847
+Weather_Condition     145    145
+   Wind_Direction      25     19
+
+Records whose State is not a 2-letter code: 0
+Wind_Direction values after standardization: ['CALM', 'E', 'ENE', 'ESE', 'N', 'NE', 'NNE', 'NNW', 'NW', 'S', 'SE', 'SSE', 'SSW', 'SW', 'VAR', 'W', 'WNW', 'WSW']
+Accident time span: 2016-01-14 22:18:33  ->  2023-04-01 01:30:00
+
+Rows after Step 2: 7,728,394
+
+==========================================================================================
+STEP 2: DATA TYPES & STANDARDIZATION (INCONSISTENCIES)
+==========================================================================================
+Distinct values per text column (before -> after standardization):
+           column  before  after
+            State      49     49
+             City   13679  13623
+           County    1871   1847
+Weather_Condition     145    145
+   Wind_Direction      25     19
+
+Records whose State is not a 2-letter code: 0
+Wind_Direction values after standardization: ['CALM', 'E', 'ENE', 'ESE', 'N', 'NE', 'NNE', 'NNW', 'NW', 'S', 'SE', 'SSE', 'SSW', 'SW', 'VAR', 'W', 'WNW', 'WSW']
+Accident time span: 2016-01-14 22:18:33  ->  2023-04-01 01:30:00
+
+Rows after Step 2: 7,728,394
+
+==========================================================================================
+STEP 3: MISSING VALUES — PROFILE & COLUMN REMOVAL
+==========================================================================================
+Columns with missing values (top 15 of 22):
+               column  missing  missing_pct
+              End_Lng  3402762        44.03
+              End_Lat  3402762        44.03
+     Precipitation_in  2203586        28.51
+         Wind_Chill_F  1999019        25.87
+       Wind_Speed_mph   571233         7.39
+        Visibility_mi   177098         2.29
+       Wind_Direction   175206         2.27
+         Humidity_pct   174144         2.25
+    Weather_Condition   173459         2.24
+        Temperature_F   163853         2.12
+          Pressure_in   140679         1.82
+    Weather_Timestamp   120228         1.56
+       Sunrise_Sunset    23246         0.30
+       Civil_Twilight    23246         0.30
+Astronomical_Twilight    23246         0.30
+
+Dropped columns and the reason:
+               column                                               reason
+          Description free-text / redundant / mostly missing (manual list)
+               Source free-text / redundant / mostly missing (manual list)
+    Weather_Timestamp free-text / redundant / mostly missing (manual list)
+         Airport_Code free-text / redundant / mostly missing (manual list)
+    Nautical_Twilight free-text / redundant / mostly missing (manual list)
+Astronomical_Twilight free-text / redundant / mostly missing (manual list)
+       Civil_Twilight free-text / redundant / mostly missing (manual list)
+              End_Lat free-text / redundant / mostly missing (manual list)
+              End_Lng free-text / redundant / mostly missing (manual list)
+         Wind_Chill_F free-text / redundant / mostly missing (manual list)
+              Country                     constant column (one value only)
+         Turning_Loop                     constant column (one value only)
+
+Columns: 46 (raw)  ->  34 (after dropping 12)
+
+==========================================================================================
+STEP 4: DUPLICATE RECORDS
+==========================================================================================
+                                                       check  rows_after  removed
+                                                 Rows before     7728394        0
+                Exact duplicate rows (all columns identical)     7728394        0
+                                      Duplicate accident IDs     7728394        0
+Same time + location + severity (same accident logged twice)     7240402   487992
+
+Total duplicates removed: 487,992 (6.314%)
+
+==========================================================================================
+STEP 5: INVALID RECORDS
+==========================================================================================
+Rows violating each rule (a row can violate more than one):
+                                                 rule  violations
+                                        ID is missing           0
+                            Severity not in {1,2,3,4}           0
+                      Start_Time missing / unparsable           0
+          End_Time missing or earlier than Start_Time           0
+Coordinates outside the US (lat 17-72, lng -180..-60)           0
+                                 Negative Distance_mi           0
+
+Rows removed as invalid: 0  ->  rows left: 7,240,402
+
+Impossible weather values (set to NULL, then imputed):
+          column valid_range  invalid_values
+   Temperature_F  (-60, 135)              58
+    Humidity_pct    (0, 100)               0
+     Pressure_in  (20, 32.5)             398
+   Visibility_mi    (0, 100)              14
+  Wind_Speed_mph    (0, 250)              21
+Precipitation_in     (0, 30)               1
+
+==========================================================================================
+STEP 6: HANDLING MISSING VALUES (IMPUTATION)
+==========================================================================================
+Missing values BEFORE imputation (columns that still have gaps):
+           column  missing  missing_pct
+ Precipitation_in  2174134        30.03
+   Wind_Speed_mph   555447         7.67
+    Visibility_mi   164747         2.28
+Weather_Condition   161636         2.23
+   Wind_Direction   161106         2.23
+     Humidity_pct   161651         2.23
+    Temperature_F   152187         2.10
+      Pressure_in   130960         1.81
+   Sunrise_Sunset    20507         0.28
+           Street     9604         0.13
+         Timezone     7409         0.10
+          Zipcode     1812         0.03
+             City      237         0.00
+
+Imputation strategy used:
+           column    method   value
+    Temperature_F    median    64.0
+     Humidity_pct    median    67.0
+      Pressure_in    median   29.86
+    Visibility_mi    median    10.0
+   Wind_Speed_mph    median     7.0
+ Precipitation_in    median     0.0
+           Street 'Unknown' Unknown
+             City 'Unknown' Unknown
+           County 'Unknown' Unknown
+            State 'Unknown' Unknown
+          Zipcode 'Unknown' Unknown
+         Timezone 'Unknown' Unknown
+   Wind_Direction 'Unknown' Unknown
+Weather_Condition 'Unknown' Unknown
+   Sunrise_Sunset      mode     Day
+  boolean columns     False        
+
+Total missing cells AFTER imputation: 0
+
+==========================================================================================
+STEP 7: OUTLIERS
+==========================================================================================
+Duration check -> zero-length: 0 | longer than 1 day: 29,256 | longer than 7 days: 5,371
+Outlier detection (IQR rule: Q1-1.5*IQR, Q3+1.5*IQR) and treatment (winsorize at 1st / 99th percentile):
+          column    Q1      Q3    IQR  IQR_lower  IQR_upper    P1    P99  IQR_outliers  IQR_outliers_pct  capped_values(P1/P99)
+     Distance_mi  0.00   0.442  0.442     -0.663      1.105  0.00   6.78        918249             12.68                  75948
+    Duration_min 30.00 121.200 91.200   -106.800    258.000 15.00 723.40        673734              9.31                 130089
+   Temperature_F 50.00  75.900 25.900     11.150    114.750 12.90  96.00         63958              0.88                 139061
+    Humidity_pct 49.00  84.000 35.000     -3.500    136.500 12.00 100.00             0              0.00                  64921
+     Pressure_in 29.39  30.030  0.640     28.430     30.990 24.67  30.44        409853              5.66                 144249
+   Visibility_mi 10.00  10.000  0.000     10.000     10.000  0.50  10.00       1394210             19.26                  76480
+  Wind_Speed_mph  5.00  10.000  5.000     -2.500     17.500  0.00  22.00        269206              3.72                  73352
+Precipitation_in  0.00   0.000  0.000      0.000      0.000  0.00   0.13        500416              6.91                  74619
+
+Treatment: values below P1 / above P99 were capped (no rows deleted).
+
+==========================================================================================
+STEP 8: FEATURE ENGINEERING
+==========================================================================================
+15 new features created:
+             feature                                                         meaning
+ Year/Month/Day/Hour                                        date parts of Start_Time
+         Day_Of_Week                                                        Mon..Sun
+          Is_Weekend                                                    1 if Sat/Sun
+              Season                            Winter/Spring/Summer/Fall from Month
+         Time_Of_Day                                 Morning/Afternoon/Evening/Night
+        Is_Rush_Hour                                     1 on weekdays 7-9 and 16-18
+           Is_Severe                                              1 if Severity >= 3
+       Weather_Group                   ~100 weather conditions grouped into 8 groups
+       Temp_Category                                     Freezing/Cold/Mild/Warm/Hot
+ Visibility_Category                                              Poor/Moderate/Good
+ Road_Features_Count number of road features (signal, junction, ...) at the accident
+            Is_Night                                     1 if Sunrise_Sunset = Night
+        Duration_min                             accident impact duration in minutes
+Weather_Data_Missing                                1 if weather values were imputed
+
+Quick sanity check on the new features:
+
+Season:
+Season   count
+Winter 2092588
+  Fall 1949489
+Summer 1614905
+Spring 1583420
+
+Time_Of_Day:
+Time_Of_Day   count
+    Morning 2737189
+  Afternoon 2133458
+    Evening 1430069
+      Night  939686
+
+Weather_Group:
+ Weather_Group   count
+         Clear 3170770
+        Cloudy 2986013
+          Rain  482856
+Low Visibility  188432
+      Snow/Ice  165456
+       Unknown  161636
+  Thunderstorm   82267
+         Other    2972
+
+==========================================================================================
+STEP 9: FINAL SUMMARY (BEFORE vs AFTER)
+==========================================================================================
+       metric        raw   cleaned
+         Rows  7,728,394 7,240,402
+ Rows removed          -   487,992
+      Columns         46        51
+Missing cells See Step 3         0
+
+Row-removal log:
+                  step  rows_before  rows_after  rows_removed                                     note
+     Remove duplicates      7728394     7240402        487992  exact + ID + (time, lat, lng, severity)
+Remove invalid records      7240402     7240402             0 severity/time/coordinates/distance rules
+
+Final schema:
+              column      type
+                  ID    string
+            Severity       int
+          Start_Time timestamp
+            End_Time timestamp
+           Start_Lat    double
+           Start_Lng    double
+         Distance_mi    double
+              Street    string
+                City    string
+              County    string
+               State    string
+             Zipcode    string
+            Timezone    string
+       Temperature_F    double
+        Humidity_pct    double
+         Pressure_in    double
+       Visibility_mi    double
+      Wind_Direction    string
+      Wind_Speed_mph    double
+    Precipitation_in    double
+   Weather_Condition    string
+             Amenity   boolean
+                Bump   boolean
+            Crossing   boolean
+            Give_Way   boolean
+            Junction   boolean
+             No_Exit   boolean
+             Railway   boolean
+          Roundabout   boolean
+             Station   boolean
+                Stop   boolean
+     Traffic_Calming   boolean
+      Traffic_Signal   boolean
+      Sunrise_Sunset    string
+Weather_Data_Missing       int
+        Duration_min    double
+                Year       int
+               Month       int
+                 Day       int
+                Hour       int
+         Day_Of_Week    string
+          Is_Weekend       int
+              Season    string
+         Time_Of_Day    string
+        Is_Rush_Hour       int
+           Is_Severe       int
+       Weather_Group    string
+       Temp_Category    string
+ Visibility_Category    string
+ Road_Features_Count       int
+            Is_Night       int
+
+Severity distribution:
+ Severity   count   pct
+        1   64424  0.89
+        2 5687629 78.55
+        3 1290471 17.82
+        4  197878  2.73
+
+Numeric summary:
+summary         Distance_mi       Duration_min     Temperature_F      Humidity_pct     Visibility_mi    Wind_Speed_mph     Precipitation_in
+  count             7240402            7240402           7240402           7240402           7240402           7240402              7240402
+   mean 0.49071436653681494 104.94446885224379 61.79763275575115 65.01883748996258  9.05718167996748 7.587787004091728  0.00356970648867268
+ stddev  1.1129793640191683 117.15258299885411 18.44117591131049 22.47770936821949 2.303764193566152   4.8823958706303 0.017525156795220154
+    min                 0.0               15.0              12.9              12.0               0.5               0.0                  0.0
+    25%                 0.0               30.0              50.0              49.0              10.0               5.0                  0.0
+    50%               0.011  65.53333333333333              64.0              67.0              10.0               7.0                  0.0
+    75%               0.444 121.31666666666666              75.9              84.0              10.0              10.0                  0.0
+    max    6.78000020980835              723.4              96.0             100.0              10.0              22.0                 0.13
+
+Compressed Parquet saved: hdfs://localhost:9000/user/bigdata/us_accidents/processed/accidents_clean.parquet
+
+Total runtime: 781.4 seconds

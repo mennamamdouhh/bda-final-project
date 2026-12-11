@@ -1,0 +1,40 @@
+Connecting to namenode via http://localhost:9870/fsck?ugi=Hp&blocks=1&path=%2Fuser%2Fbigdata%2Fus_accidents%2Fprocessed
+FSCK started by Hp (auth:SIMPLE) from /127.0.0.1 for path /user/bigdata/us_accidents/processed at Sat Dec 12 01:19:47 EET 2026
+
+
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			2
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	468012107 B
+ Total files:	65
+ Total blocks (validated):	64 (avg. block size 7312689 B)
+ Minimally replicated blocks:	64 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+FSCK ended at Sat Dec 12 01:19:47 EET 2026 in 6 milliseconds
+
+
+The filesystem under path '/user/bigdata/us_accidents/processed' is HEALTHY
