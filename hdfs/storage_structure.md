@@ -22,3 +22,17 @@
 
 \- fsck status: HEALTHY
 
+
+
+\## Processed data (output of the cleaning notebook)
+
+\- Path: /user/bigdata/us\_accidents/processed/accidents\_clean.parquet
+
+\- Format: Parquet, Snappy-compressed, 64 part files
+
+\- Size: 446.3 MB (468,012,107 bytes)
+
+\- Rows: 7,240,402 | Columns: 51
+
+\- Replication factor: 1
+
