@@ -8,3 +8,5 @@ mapreduce/inputs/
 !results/spark_accidents_by_state.csv
 !results/ml_model_comparison.csv
 !results/ml_feature_importance.csv
+!results/ml_model_comparison.csv
+!results/ml_feature_importance.csv
