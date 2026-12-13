@@ -6,3 +6,5 @@ mapreduce/inputs/
 !results/performance_log.csv
 !results/performance_log.csv
 !results/spark_accidents_by_state.csv
+!results/ml_model_comparison.csv
+!results/ml_feature_importance.csv
