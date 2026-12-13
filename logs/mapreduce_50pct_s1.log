@@ -1,0 +1,293 @@
+2026-12-13 02:27:28,791 INFO impl.MetricsConfig: Loaded properties from hadoop-metrics2.properties
+2026-12-13 02:27:28,855 INFO impl.MetricsSystemImpl: Scheduled Metric snapshot period at 10 second(s).
+2026-12-13 02:27:28,856 INFO impl.MetricsSystemImpl: JobTracker metrics system started
+2026-12-13 02:27:28,865 WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+2026-12-13 02:27:29,257 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-13 02:27:29,308 INFO mapreduce.JobSubmitter: number of splits:1
+2026-12-13 02:27:29,380 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_local1741627495_0001
+2026-12-13 02:27:29,382 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-13 02:27:29,488 INFO mapreduce.Job: The url to track the job: http://localhost:8080/
+2026-12-13 02:27:29,489 INFO mapreduce.Job: Running job: job_local1741627495_0001
+2026-12-13 02:27:29,489 INFO mapred.LocalJobRunner: OutputCommitter set in config null
+2026-12-13 02:27:29,491 INFO mapred.LocalJobRunner: OutputCommitter is org.apache.hadoop.mapred.FileOutputCommitter
+2026-12-13 02:27:29,505 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-13 02:27:29,505 INFO output.FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-13 02:27:29,534 INFO mapred.LocalJobRunner: Waiting for map tasks
+2026-12-13 02:27:29,537 INFO mapred.LocalJobRunner: Starting task: attempt_local1741627495_0001_m_000000_0
+2026-12-13 02:27:29,555 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-13 02:27:29,556 INFO output.FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-13 02:27:29,562 INFO util.ProcfsBasedProcessTree: ProcfsBasedProcessTree currently is supported only on Linux.
+2026-12-13 02:27:29,591 INFO mapred.Task:  Using ResourceCalculatorProcessTree : org.apache.hadoop.yarn.util.WindowsBasedProcessTree@58d38602
+2026-12-13 02:27:29,606 INFO mapred.MapTask: Processing split: hdfs://localhost:9000/user/bigdata/us_accidents/processed/mapreduce_input/state_input_50pct.txt:0+10860603
+2026-12-13 02:27:29,617 INFO mapred.MapTask: numReduceTasks: 1
+2026-12-13 02:27:29,637 INFO mapred.MapTask: (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-13 02:27:29,637 INFO mapred.MapTask: mapreduce.task.io.sort.mb: 100
+2026-12-13 02:27:29,637 INFO mapred.MapTask: soft limit at 83886080
+2026-12-13 02:27:29,637 INFO mapred.MapTask: bufstart = 0; bufvoid = 104857600
+2026-12-13 02:27:29,637 INFO mapred.MapTask: kvstart = 26214396; length = 6553600
+2026-12-13 02:27:29,640 INFO mapred.MapTask: Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-13 02:27:29,641 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\mapper.py]
+2026-12-13 02:27:29,643 INFO Configuration.deprecation: mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-13 02:27:29,643 INFO Configuration.deprecation: map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-13 02:27:29,643 INFO Configuration.deprecation: mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-13 02:27:29,643 INFO Configuration.deprecation: mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-13 02:27:29,644 INFO Configuration.deprecation: mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-13 02:27:29,644 INFO Configuration.deprecation: mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-13 02:27:29,644 INFO Configuration.deprecation: map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-13 02:27:29,644 INFO Configuration.deprecation: mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-13 02:27:29,644 INFO Configuration.deprecation: map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-13 02:27:29,645 INFO Configuration.deprecation: mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-13 02:27:29,645 INFO Configuration.deprecation: user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-13 02:27:29,645 INFO Configuration.deprecation: mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-13 02:27:29,738 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:29,738 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:29,738 INFO streaming.PipeMapRed: R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:29,741 INFO streaming.PipeMapRed: R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:29,749 INFO streaming.PipeMapRed: R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:29,768 INFO streaming.PipeMapRed: Records R/W=43691/1
+2026-12-13 02:27:29,876 INFO streaming.PipeMapRed: R/W/S=100000/84630/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:29,989 INFO streaming.PipeMapRed: R/W/S=200000/173355/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:30,102 INFO streaming.PipeMapRed: R/W/S=300000/260715/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:30,261 INFO streaming.PipeMapRed: R/W/S=400000/389887/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:30,373 INFO streaming.PipeMapRed: R/W/S=500000/479115/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:30,486 INFO streaming.PipeMapRed: R/W/S=600000/566475/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:30,503 INFO mapreduce.Job: Job job_local1741627495_0001 running in uber mode : false
+2026-12-13 02:27:30,503 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-13 02:27:30,642 INFO streaming.PipeMapRed: R/W/S=700000/694785/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:30,753 INFO streaming.PipeMapRed: R/W/S=800000/784875/0 in:800000=800000/1 [rec/s] out:784875=784875/1 [rec/s]
+2026-12-13 02:27:30,864 INFO streaming.PipeMapRed: R/W/S=900000/872235/0 in:900000=900000/1 [rec/s] out:872235=872235/1 [rec/s]
+2026-12-13 02:27:30,978 INFO streaming.PipeMapRed: R/W/S=1000000/959595/0 in:1000000=1000000/1 [rec/s] out:959595=959595/1 [rec/s]
+2026-12-13 02:27:31,134 INFO streaming.PipeMapRed: R/W/S=1100000/1089270/0 in:1100000=1100000/1 [rec/s] out:1089270=1089270/1 [rec/s]
+2026-12-13 02:27:31,261 INFO streaming.PipeMapRed: R/W/S=1200000/1177995/0 in:1200000=1200000/1 [rec/s] out:1177995=1177995/1 [rec/s]
+2026-12-13 02:27:31,385 INFO streaming.PipeMapRed: R/W/S=1300000/1265355/0 in:1300000=1300000/1 [rec/s] out:1265355=1265355/1 [rec/s]
+2026-12-13 02:27:31,553 INFO streaming.PipeMapRed: R/W/S=1400000/1393665/0 in:1400000=1400000/1 [rec/s] out:1393665=1393665/1 [rec/s]
+2026-12-13 02:27:31,686 INFO streaming.PipeMapRed: R/W/S=1500000/1483755/0 in:750000=1500000/2 [rec/s] out:741877=1483755/2 [rec/s]
+2026-12-13 02:27:31,801 INFO streaming.PipeMapRed: R/W/S=1600000/1571115/0 in:800000=1600000/2 [rec/s] out:785557=1571115/2 [rec/s]
+2026-12-13 02:27:31,916 INFO streaming.PipeMapRed: R/W/S=1700000/1658475/0 in:850000=1700000/2 [rec/s] out:829237=1658475/2 [rec/s]
+2026-12-13 02:27:32,080 INFO streaming.PipeMapRed: R/W/S=1800000/1788150/0 in:900000=1800000/2 [rec/s] out:894075=1788150/2 [rec/s]
+2026-12-13 02:27:32,202 INFO streaming.PipeMapRed: R/W/S=1900000/1876875/0 in:950000=1900000/2 [rec/s] out:938437=1876875/2 [rec/s]
+2026-12-13 02:27:32,327 INFO streaming.PipeMapRed: R/W/S=2000000/1964235/0 in:1000000=2000000/2 [rec/s] out:982117=1964235/2 [rec/s]
+2026-12-13 02:27:32,497 INFO streaming.PipeMapRed: R/W/S=2100000/2092545/0 in:1050000=2100000/2 [rec/s] out:1046272=2092545/2 [rec/s]
+2026-12-13 02:27:32,617 INFO streaming.PipeMapRed: R/W/S=2200000/2182635/0 in:1100000=2200000/2 [rec/s] out:1091317=2182635/2 [rec/s]
+2026-12-13 02:27:32,747 INFO streaming.PipeMapRed: R/W/S=2300000/2269995/0 in:766666=2300000/3 [rec/s] out:756665=2269995/3 [rec/s]
+2026-12-13 02:27:32,884 INFO streaming.PipeMapRed: R/W/S=2400000/2357355/0 in:800000=2400000/3 [rec/s] out:785785=2357355/3 [rec/s]
+2026-12-13 02:27:33,080 INFO streaming.PipeMapRed: R/W/S=2500000/2487030/0 in:833333=2500000/3 [rec/s] out:829010=2487030/3 [rec/s]
+2026-12-13 02:27:33,217 INFO streaming.PipeMapRed: R/W/S=2600000/2575755/0 in:866666=2600000/3 [rec/s] out:858585=2575755/3 [rec/s]
+2026-12-13 02:27:33,353 INFO streaming.PipeMapRed: R/W/S=2700000/2663115/0 in:900000=2700000/3 [rec/s] out:887705=2663115/3 [rec/s]
+2026-12-13 02:27:33,546 INFO streaming.PipeMapRed: R/W/S=2800000/2791425/0 in:933333=2800000/3 [rec/s] out:930475=2791425/3 [rec/s]
+2026-12-13 02:27:33,731 INFO streaming.PipeMapRed: R/W/S=2900000/2881515/0 in:725000=2900000/4 [rec/s] out:720378=2881515/4 [rec/s]
+2026-12-13 02:27:33,887 INFO streaming.PipeMapRed: R/W/S=3000000/2968875/0 in:750000=3000000/4 [rec/s] out:742218=2968875/4 [rec/s]
+2026-12-13 02:27:34,041 INFO streaming.PipeMapRed: R/W/S=3100000/3056235/0 in:775000=3100000/4 [rec/s] out:764058=3056235/4 [rec/s]
+2026-12-13 02:27:34,246 INFO streaming.PipeMapRed: R/W/S=3200000/3185910/0 in:800000=3200000/4 [rec/s] out:796477=3185910/4 [rec/s]
+2026-12-13 02:27:34,379 INFO streaming.PipeMapRed: R/W/S=3300000/3274635/0 in:825000=3300000/4 [rec/s] out:818658=3274635/4 [rec/s]
+2026-12-13 02:27:34,513 INFO streaming.PipeMapRed: R/W/S=3400000/3361995/0 in:850000=3400000/4 [rec/s] out:840498=3361995/4 [rec/s]
+2026-12-13 02:27:34,734 INFO streaming.PipeMapRed: R/W/S=3500000/3491670/0 in:700000=3500000/5 [rec/s] out:698334=3491670/5 [rec/s]
+2026-12-13 02:27:34,880 INFO streaming.PipeMapRed: R/W/S=3600000/3580395/0 in:720000=3600000/5 [rec/s] out:716079=3580395/5 [rec/s]
+2026-12-13 02:27:34,948 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:27:34,949 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:27:34,952 INFO mapred.LocalJobRunner: 
+2026-12-13 02:27:34,952 INFO mapred.MapTask: Starting flush of map output
+2026-12-13 02:27:34,952 INFO mapred.MapTask: Spilling map output
+2026-12-13 02:27:34,952 INFO mapred.MapTask: bufstart = 0; bufend = 18101005; bufvoid = 104857600
+2026-12-13 02:27:34,952 INFO mapred.MapTask: kvstart = 26214396(104857584); kvend = 11733596(46934384); length = 14480801/6553600
+2026-12-13 02:27:35,955 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\reducer.py]
+2026-12-13 02:27:35,956 INFO Configuration.deprecation: mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-13 02:27:35,970 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:35,970 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:35,970 INFO streaming.PipeMapRed: R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:35,975 INFO streaming.PipeMapRed: R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:35,984 INFO streaming.PipeMapRed: R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:36,090 INFO streaming.PipeMapRed: R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:36,162 INFO streaming.PipeMapRed: R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:36,233 INFO streaming.PipeMapRed: R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:36,299 INFO streaming.PipeMapRed: R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:36,366 INFO streaming.PipeMapRed: R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:36,419 INFO streaming.PipeMapRed: R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:36,485 INFO streaming.PipeMapRed: R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:36,552 INFO streaming.PipeMapRed: R/W/S=800000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:36,619 INFO streaming.PipeMapRed: R/W/S=900000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:36,687 INFO streaming.PipeMapRed: R/W/S=1000000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:36,743 INFO streaming.PipeMapRed: R/W/S=1100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:36,810 INFO streaming.PipeMapRed: R/W/S=1200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:36,876 INFO streaming.PipeMapRed: R/W/S=1300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:36,943 INFO streaming.PipeMapRed: R/W/S=1400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:37,013 INFO streaming.PipeMapRed: R/W/S=1500000/0/0 in:1500000=1500000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:37,084 INFO streaming.PipeMapRed: R/W/S=1600000/0/0 in:1600000=1600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:37,142 INFO streaming.PipeMapRed: R/W/S=1700000/0/0 in:1700000=1700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:37,213 INFO streaming.PipeMapRed: R/W/S=1800000/0/0 in:1800000=1800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:37,283 INFO streaming.PipeMapRed: R/W/S=1900000/0/0 in:1900000=1900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:37,354 INFO streaming.PipeMapRed: R/W/S=2000000/0/0 in:2000000=2000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:37,425 INFO streaming.PipeMapRed: R/W/S=2100000/0/0 in:2100000=2100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:37,482 INFO streaming.PipeMapRed: R/W/S=2200000/0/0 in:2200000=2200000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:37,553 INFO streaming.PipeMapRed: R/W/S=2300000/0/0 in:2300000=2300000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:37,623 INFO streaming.PipeMapRed: R/W/S=2400000/0/0 in:2400000=2400000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:37,693 INFO streaming.PipeMapRed: R/W/S=2500000/0/0 in:2500000=2500000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:37,763 INFO streaming.PipeMapRed: R/W/S=2600000/0/0 in:2600000=2600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:37,818 INFO streaming.PipeMapRed: R/W/S=2700000/0/0 in:2700000=2700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:37,888 INFO streaming.PipeMapRed: R/W/S=2800000/0/0 in:2800000=2800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:37,956 INFO streaming.PipeMapRed: R/W/S=2900000/0/0 in:2900000=2900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:27:38,023 INFO streaming.PipeMapRed: R/W/S=3000000/0/0 in:1500000=3000000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:27:38,092 INFO streaming.PipeMapRed: R/W/S=3100000/0/0 in:1550000=3100000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:27:38,158 INFO streaming.PipeMapRed: R/W/S=3200000/0/0 in:1600000=3200000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:27:38,211 INFO streaming.PipeMapRed: R/W/S=3300000/0/0 in:1650000=3300000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:27:38,301 INFO streaming.PipeMapRed: R/W/S=3400000/0/0 in:1700000=3400000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:27:38,370 INFO streaming.PipeMapRed: R/W/S=3500000/0/0 in:1750000=3500000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:27:38,442 INFO streaming.PipeMapRed: R/W/S=3600000/0/0 in:1800000=3600000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:27:38,472 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:27:38,472 INFO streaming.PipeMapRed: Records R/W=3620201/1
+2026-12-13 02:27:38,473 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:27:38,474 INFO mapred.MapTask: Finished spill 0
+2026-12-13 02:27:38,491 INFO mapred.Task: Task:attempt_local1741627495_0001_m_000000_0 is done. And is in the process of committing
+2026-12-13 02:27:38,494 INFO mapred.LocalJobRunner: Records R/W=3620201/1
+2026-12-13 02:27:38,494 INFO mapred.Task: Task 'attempt_local1741627495_0001_m_000000_0' done.
+2026-12-13 02:27:38,501 INFO mapred.Task: Final Counters for attempt_local1741627495_0001_m_000000_0: Counters: 24
+	File System Counters
+		FILE: Number of bytes read=176745
+		FILE: Number of bytes written=735277
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=10860603
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=5
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=3620201
+		Map output records=3620201
+		Map output bytes=18101005
+		Map output materialized bytes=537
+		Input split bytes=147
+		Combine input records=3620201
+		Combine output records=49
+		Spilled Records=49
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=8
+		Total committed heap usage (bytes)=334495744
+	File Input Format Counters 
+		Bytes Read=10860603
+2026-12-13 02:27:38,502 INFO mapred.LocalJobRunner: Finishing task: attempt_local1741627495_0001_m_000000_0
+2026-12-13 02:27:38,502 INFO mapred.LocalJobRunner: map task executor complete.
+2026-12-13 02:27:38,504 INFO mapred.LocalJobRunner: Waiting for reduce tasks
+2026-12-13 02:27:38,505 INFO mapred.LocalJobRunner: Starting task: attempt_local1741627495_0001_r_000000_0
+2026-12-13 02:27:38,513 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-13 02:27:38,513 INFO output.FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-13 02:27:38,514 INFO util.ProcfsBasedProcessTree: ProcfsBasedProcessTree currently is supported only on Linux.
+2026-12-13 02:27:38,549 INFO mapred.Task:  Using ResourceCalculatorProcessTree : org.apache.hadoop.yarn.util.WindowsBasedProcessTree@3c2c4c39
+2026-12-13 02:27:38,555 INFO mapred.ReduceTask: Using ShuffleConsumerPlugin: org.apache.hadoop.mapreduce.task.reduce.Shuffle@7d32057
+2026-12-13 02:27:38,557 WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+2026-12-13 02:27:38,558 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-13 02:27:38,580 INFO reduce.MergeManagerImpl: MergerManager: memoryLimit=334338464, maxSingleShuffleLimit=83584616, mergeThreshold=220663392, ioSortFactor=10, memToMemMergeOutputsThreshold=10
+2026-12-13 02:27:38,582 INFO reduce.EventFetcher: attempt_local1741627495_0001_r_000000_0 Thread started: EventFetcher for fetching Map Completion Events
+2026-12-13 02:27:38,609 INFO reduce.LocalFetcher: localfetcher#1 about to shuffle output of map attempt_local1741627495_0001_m_000000_0 decomp: 533 len: 537 to MEMORY
+2026-12-13 02:27:38,622 INFO reduce.InMemoryMapOutput: Read 533 bytes from map-output for attempt_local1741627495_0001_m_000000_0
+2026-12-13 02:27:38,623 INFO reduce.MergeManagerImpl: closeInMemoryFile -> map-output of size: 533, inMemoryMapOutputs.size() -> 1, commitMemory -> 0, usedMemory ->533
+2026-12-13 02:27:38,624 INFO reduce.EventFetcher: EventFetcher is interrupted.. Returning
+2026-12-13 02:27:38,625 INFO mapred.LocalJobRunner: 1 / 1 copied.
+2026-12-13 02:27:38,625 INFO reduce.MergeManagerImpl: finalMerge called with 1 in-memory map-outputs and 0 on-disk map-outputs
+2026-12-13 02:27:38,639 INFO mapred.Merger: Merging 1 sorted segments
+2026-12-13 02:27:38,639 INFO mapred.Merger: Down to the last merge-pass, with 1 segments left of total size: 528 bytes
+2026-12-13 02:27:38,641 INFO reduce.MergeManagerImpl: Merged 1 segments, 533 bytes to disk to satisfy reduce memory limit
+2026-12-13 02:27:38,642 INFO reduce.MergeManagerImpl: Merging 1 files, 537 bytes from disk
+2026-12-13 02:27:38,643 INFO reduce.MergeManagerImpl: Merging 0 segments, 0 bytes from memory into reduce
+2026-12-13 02:27:38,643 INFO mapred.Merger: Merging 1 sorted segments
+2026-12-13 02:27:38,646 INFO mapred.Merger: Down to the last merge-pass, with 1 segments left of total size: 528 bytes
+2026-12-13 02:27:38,646 INFO mapred.LocalJobRunner: 1 / 1 copied.
+2026-12-13 02:27:38,648 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\reducer.py]
+2026-12-13 02:27:38,650 INFO Configuration.deprecation: mapred.job.tracker is deprecated. Instead, use mapreduce.jobtracker.address
+2026-12-13 02:27:38,650 INFO Configuration.deprecation: mapred.map.tasks is deprecated. Instead, use mapreduce.job.maps
+2026-12-13 02:27:38,707 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:38,708 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:27:38,727 INFO streaming.PipeMapRed: Records R/W=49/1
+2026-12-13 02:27:38,731 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:27:38,732 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:27:38,792 INFO mapred.Task: Task:attempt_local1741627495_0001_r_000000_0 is done. And is in the process of committing
+2026-12-13 02:27:38,794 INFO mapred.LocalJobRunner: 1 / 1 copied.
+2026-12-13 02:27:38,794 INFO mapred.Task: Task attempt_local1741627495_0001_r_000000_0 is allowed to commit now
+2026-12-13 02:27:38,812 INFO output.FileOutputCommitter: Saved output of task 'attempt_local1741627495_0001_r_000000_0' to hdfs://localhost:9000/user/bigdata/us_accidents/results/mapreduce/state_counts_50pct_s1
+2026-12-13 02:27:38,812 INFO mapred.LocalJobRunner: Records R/W=49/1 > reduce
+2026-12-13 02:27:38,812 INFO mapred.Task: Task 'attempt_local1741627495_0001_r_000000_0' done.
+2026-12-13 02:27:38,813 INFO mapred.Task: Final Counters for attempt_local1741627495_0001_r_000000_0: Counters: 30
+	File System Counters
+		FILE: Number of bytes read=177851
+		FILE: Number of bytes written=735814
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=10860603
+		HDFS: Number of bytes written=433
+		HDFS: Number of read operations=10
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=3
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=49
+		Reduce shuffle bytes=537
+		Reduce input records=49
+		Reduce output records=49
+		Spilled Records=49
+		Shuffled Maps =1
+		Failed Shuffles=0
+		Merged Map outputs=1
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=334495744
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Output Format Counters 
+		Bytes Written=433
+2026-12-13 02:27:38,813 INFO mapred.LocalJobRunner: Finishing task: attempt_local1741627495_0001_r_000000_0
+2026-12-13 02:27:38,813 INFO mapred.LocalJobRunner: reduce task executor complete.
+2026-12-13 02:27:39,564 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-13 02:27:39,564 INFO mapreduce.Job: Job job_local1741627495_0001 completed successfully
+2026-12-13 02:27:39,573 INFO mapreduce.Job: Counters: 36
+	File System Counters
+		FILE: Number of bytes read=354596
+		FILE: Number of bytes written=1471091
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=21721206
+		HDFS: Number of bytes written=433
+		HDFS: Number of read operations=15
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=4
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=3620201
+		Map output records=3620201
+		Map output bytes=18101005
+		Map output materialized bytes=537
+		Input split bytes=147
+		Combine input records=3620201
+		Combine output records=49
+		Reduce input groups=49
+		Reduce shuffle bytes=537
+		Reduce input records=49
+		Reduce output records=49
+		Spilled Records=98
+		Shuffled Maps =1
+		Failed Shuffles=0
+		Merged Map outputs=1
+		GC time elapsed (ms)=8
+		Total committed heap usage (bytes)=668991488
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=10860603
+	File Output Format Counters 
+		Bytes Written=433
+2026-12-13 02:27:39,573 INFO streaming.StreamJob: Output directory: /user/bigdata/us_accidents/results/mapreduce/state_counts_50pct_s1

@@ -1,0 +1,1111 @@
+2026-12-13 02:29:28,667 INFO impl.MetricsConfig: Loaded properties from hadoop-metrics2.properties
+2026-12-13 02:29:28,734 INFO impl.MetricsSystemImpl: Scheduled Metric snapshot period at 10 second(s).
+2026-12-13 02:29:28,734 INFO impl.MetricsSystemImpl: JobTracker metrics system started
+2026-12-13 02:29:28,743 WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+2026-12-13 02:29:29,174 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-13 02:29:29,212 INFO mapreduce.JobSubmitter: number of splits:1
+2026-12-13 02:29:29,285 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_local1639380410_0001
+2026-12-13 02:29:29,285 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-13 02:29:29,396 INFO mapreduce.Job: The url to track the job: http://localhost:8080/
+2026-12-13 02:29:29,398 INFO mapreduce.Job: Running job: job_local1639380410_0001
+2026-12-13 02:29:29,398 INFO mapred.LocalJobRunner: OutputCommitter set in config null
+2026-12-13 02:29:29,400 INFO mapred.LocalJobRunner: OutputCommitter is org.apache.hadoop.mapred.FileOutputCommitter
+2026-12-13 02:29:29,417 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-13 02:29:29,417 INFO output.FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-13 02:29:29,448 INFO mapred.LocalJobRunner: Waiting for map tasks
+2026-12-13 02:29:29,450 INFO mapred.LocalJobRunner: Starting task: attempt_local1639380410_0001_m_000000_0
+2026-12-13 02:29:29,470 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-13 02:29:29,470 INFO output.FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-13 02:29:29,476 INFO util.ProcfsBasedProcessTree: ProcfsBasedProcessTree currently is supported only on Linux.
+2026-12-13 02:29:29,506 INFO mapred.Task:  Using ResourceCalculatorProcessTree : org.apache.hadoop.yarn.util.WindowsBasedProcessTree@2d66847b
+2026-12-13 02:29:29,525 INFO mapred.MapTask: Processing split: hdfs://localhost:9000/user/bigdata/us_accidents/processed/mapreduce_input/state_input_x5.txt:0+108606030
+2026-12-13 02:29:29,538 INFO mapred.MapTask: numReduceTasks: 1
+2026-12-13 02:29:29,560 INFO mapred.MapTask: (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-13 02:29:29,560 INFO mapred.MapTask: mapreduce.task.io.sort.mb: 100
+2026-12-13 02:29:29,560 INFO mapred.MapTask: soft limit at 83886080
+2026-12-13 02:29:29,560 INFO mapred.MapTask: bufstart = 0; bufvoid = 104857600
+2026-12-13 02:29:29,560 INFO mapred.MapTask: kvstart = 26214396; length = 6553600
+2026-12-13 02:29:29,564 INFO mapred.MapTask: Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-13 02:29:29,565 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\mapper.py]
+2026-12-13 02:29:29,567 INFO Configuration.deprecation: mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-13 02:29:29,567 INFO Configuration.deprecation: map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-13 02:29:29,568 INFO Configuration.deprecation: mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-13 02:29:29,568 INFO Configuration.deprecation: mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-13 02:29:29,568 INFO Configuration.deprecation: mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-13 02:29:29,568 INFO Configuration.deprecation: mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-13 02:29:29,568 INFO Configuration.deprecation: map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-13 02:29:29,568 INFO Configuration.deprecation: mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-13 02:29:29,568 INFO Configuration.deprecation: map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-13 02:29:29,569 INFO Configuration.deprecation: mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-13 02:29:29,569 INFO Configuration.deprecation: user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-13 02:29:29,569 INFO Configuration.deprecation: mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-13 02:29:29,659 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:29,659 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:29,660 INFO streaming.PipeMapRed: R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:29,662 INFO streaming.PipeMapRed: R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:29,670 INFO streaming.PipeMapRed: R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:29,690 INFO streaming.PipeMapRed: Records R/W=43691/1
+2026-12-13 02:29:29,813 INFO streaming.PipeMapRed: R/W/S=100000/85436/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:29,946 INFO streaming.PipeMapRed: R/W/S=200000/173355/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:30,063 INFO streaming.PipeMapRed: R/W/S=300000/260715/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:30,239 INFO streaming.PipeMapRed: R/W/S=400000/390390/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:30,363 INFO streaming.PipeMapRed: R/W/S=500000/479115/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:30,417 INFO mapreduce.Job: Job job_local1639380410_0001 running in uber mode : false
+2026-12-13 02:29:30,417 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-13 02:29:30,478 INFO streaming.PipeMapRed: R/W/S=600000/566475/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:30,633 INFO streaming.PipeMapRed: R/W/S=700000/694785/0 in:700000=700000/1 [rec/s] out:694785=694785/1 [rec/s]
+2026-12-13 02:29:30,745 INFO streaming.PipeMapRed: R/W/S=800000/784875/0 in:800000=800000/1 [rec/s] out:784875=784875/1 [rec/s]
+2026-12-13 02:29:30,857 INFO streaming.PipeMapRed: R/W/S=900000/872235/0 in:900000=900000/1 [rec/s] out:872235=872235/1 [rec/s]
+2026-12-13 02:29:30,969 INFO streaming.PipeMapRed: R/W/S=1000000/959595/0 in:1000000=1000000/1 [rec/s] out:959595=959595/1 [rec/s]
+2026-12-13 02:29:31,130 INFO streaming.PipeMapRed: R/W/S=1100000/1089270/0 in:1100000=1100000/1 [rec/s] out:1089270=1089270/1 [rec/s]
+2026-12-13 02:29:31,242 INFO streaming.PipeMapRed: R/W/S=1200000/1177995/0 in:1200000=1200000/1 [rec/s] out:1177995=1177995/1 [rec/s]
+2026-12-13 02:29:31,355 INFO streaming.PipeMapRed: R/W/S=1300000/1265355/0 in:1300000=1300000/1 [rec/s] out:1265355=1265355/1 [rec/s]
+2026-12-13 02:29:31,515 INFO streaming.PipeMapRed: R/W/S=1400000/1393665/0 in:1400000=1400000/1 [rec/s] out:1393665=1393665/1 [rec/s]
+2026-12-13 02:29:31,631 INFO streaming.PipeMapRed: R/W/S=1500000/1483755/0 in:750000=1500000/2 [rec/s] out:741877=1483755/2 [rec/s]
+2026-12-13 02:29:31,743 INFO streaming.PipeMapRed: R/W/S=1600000/1571115/0 in:800000=1600000/2 [rec/s] out:785557=1571115/2 [rec/s]
+2026-12-13 02:29:31,856 INFO streaming.PipeMapRed: R/W/S=1700000/1658475/0 in:850000=1700000/2 [rec/s] out:829237=1658475/2 [rec/s]
+2026-12-13 02:29:32,014 INFO streaming.PipeMapRed: R/W/S=1800000/1788150/0 in:900000=1800000/2 [rec/s] out:894075=1788150/2 [rec/s]
+2026-12-13 02:29:32,127 INFO streaming.PipeMapRed: R/W/S=1900000/1876875/0 in:950000=1900000/2 [rec/s] out:938437=1876875/2 [rec/s]
+2026-12-13 02:29:32,239 INFO streaming.PipeMapRed: R/W/S=2000000/1964235/0 in:1000000=2000000/2 [rec/s] out:982117=1964235/2 [rec/s]
+2026-12-13 02:29:32,396 INFO streaming.PipeMapRed: R/W/S=2100000/2092545/0 in:1050000=2100000/2 [rec/s] out:1046272=2092545/2 [rec/s]
+2026-12-13 02:29:32,509 INFO streaming.PipeMapRed: R/W/S=2200000/2182635/0 in:1100000=2200000/2 [rec/s] out:1091317=2182635/2 [rec/s]
+2026-12-13 02:29:32,628 INFO streaming.PipeMapRed: R/W/S=2300000/2269995/0 in:766666=2300000/3 [rec/s] out:756665=2269995/3 [rec/s]
+2026-12-13 02:29:32,760 INFO streaming.PipeMapRed: R/W/S=2400000/2357355/0 in:800000=2400000/3 [rec/s] out:785785=2357355/3 [rec/s]
+2026-12-13 02:29:32,945 INFO streaming.PipeMapRed: R/W/S=2500000/2487030/0 in:833333=2500000/3 [rec/s] out:829010=2487030/3 [rec/s]
+2026-12-13 02:29:33,081 INFO streaming.PipeMapRed: R/W/S=2600000/2575755/0 in:866666=2600000/3 [rec/s] out:858585=2575755/3 [rec/s]
+2026-12-13 02:29:33,213 INFO streaming.PipeMapRed: R/W/S=2700000/2663115/0 in:900000=2700000/3 [rec/s] out:887705=2663115/3 [rec/s]
+2026-12-13 02:29:33,400 INFO streaming.PipeMapRed: R/W/S=2800000/2791425/0 in:933333=2800000/3 [rec/s] out:930475=2791425/3 [rec/s]
+2026-12-13 02:29:33,532 INFO streaming.PipeMapRed: R/W/S=2900000/2881515/0 in:966666=2900000/3 [rec/s] out:960505=2881515/3 [rec/s]
+2026-12-13 02:29:33,664 INFO streaming.PipeMapRed: R/W/S=3000000/2968875/0 in:750000=3000000/4 [rec/s] out:742218=2968875/4 [rec/s]
+2026-12-13 02:29:33,799 INFO streaming.PipeMapRed: R/W/S=3100000/3056235/0 in:775000=3100000/4 [rec/s] out:764058=3056235/4 [rec/s]
+2026-12-13 02:29:33,978 INFO streaming.PipeMapRed: R/W/S=3200000/3185910/0 in:800000=3200000/4 [rec/s] out:796477=3185910/4 [rec/s]
+2026-12-13 02:29:34,111 INFO streaming.PipeMapRed: R/W/S=3300000/3274635/0 in:825000=3300000/4 [rec/s] out:818658=3274635/4 [rec/s]
+2026-12-13 02:29:34,239 INFO streaming.PipeMapRed: R/W/S=3400000/3361995/0 in:850000=3400000/4 [rec/s] out:840498=3361995/4 [rec/s]
+2026-12-13 02:29:34,422 INFO streaming.PipeMapRed: R/W/S=3500000/3491670/0 in:875000=3500000/4 [rec/s] out:872917=3491670/4 [rec/s]
+2026-12-13 02:29:34,554 INFO streaming.PipeMapRed: R/W/S=3600000/3580395/0 in:900000=3600000/4 [rec/s] out:895098=3580395/4 [rec/s]
+2026-12-13 02:29:34,686 INFO streaming.PipeMapRed: R/W/S=3700000/3667755/0 in:740000=3700000/5 [rec/s] out:733551=3667755/5 [rec/s]
+2026-12-13 02:29:34,816 INFO streaming.PipeMapRed: R/W/S=3800000/3755115/0 in:760000=3800000/5 [rec/s] out:751023=3755115/5 [rec/s]
+2026-12-13 02:29:35,001 INFO streaming.PipeMapRed: R/W/S=3900000/3884790/0 in:780000=3900000/5 [rec/s] out:776958=3884790/5 [rec/s]
+2026-12-13 02:29:35,134 INFO streaming.PipeMapRed: R/W/S=4000000/3973515/0 in:800000=4000000/5 [rec/s] out:794703=3973515/5 [rec/s]
+2026-12-13 02:29:35,165 INFO mapred.MapTask: Spilling map output
+2026-12-13 02:29:35,165 INFO mapred.MapTask: bufstart = 0; bufend = 19972875; bufvoid = 104857600
+2026-12-13 02:29:35,165 INFO mapred.MapTask: kvstart = 26214396(104857584); kvend = 10236100(40944400); length = 15978297/6553600
+2026-12-13 02:29:35,165 INFO mapred.MapTask: (EQUATOR) 30458629 kvi 7614652(30458608)
+2026-12-13 02:29:35,279 INFO streaming.PipeMapRed: R/W/S=4100000/4060875/0 in:820000=4100000/5 [rec/s] out:812175=4060875/5 [rec/s]
+2026-12-13 02:29:35,540 INFO streaming.PipeMapRed: R/W/S=4200000/4190550/0 in:840000=4200000/5 [rec/s] out:838110=4190550/5 [rec/s]
+2026-12-13 02:29:35,674 INFO streaming.PipeMapRed: R/W/S=4300000/4279275/0 in:716666=4300000/6 [rec/s] out:713212=4279275/6 [rec/s]
+2026-12-13 02:29:35,811 INFO streaming.PipeMapRed: R/W/S=4400000/4366635/0 in:733333=4400000/6 [rec/s] out:727772=4366635/6 [rec/s]
+2026-12-13 02:29:35,948 INFO streaming.PipeMapRed: R/W/S=4500000/4453995/0 in:750000=4500000/6 [rec/s] out:742332=4453995/6 [rec/s]
+2026-12-13 02:29:36,152 INFO streaming.PipeMapRed: R/W/S=4600000/4585035/0 in:766666=4600000/6 [rec/s] out:764172=4585035/6 [rec/s]
+2026-12-13 02:29:36,259 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\reducer.py]
+2026-12-13 02:29:36,260 INFO Configuration.deprecation: mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-13 02:29:36,275 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:36,276 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:36,276 INFO streaming.PipeMapRed: R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:36,279 INFO streaming.PipeMapRed: R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:36,289 INFO streaming.PipeMapRed: R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:36,384 INFO streaming.PipeMapRed: R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:36,456 INFO streaming.PipeMapRed: R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:36,519 INFO streaming.PipeMapRed: R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:36,582 INFO streaming.PipeMapRed: R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:36,645 INFO streaming.PipeMapRed: R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:36,695 INFO streaming.PipeMapRed: R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:36,758 INFO streaming.PipeMapRed: R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:36,822 INFO streaming.PipeMapRed: R/W/S=800000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:36,885 INFO streaming.PipeMapRed: R/W/S=900000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:36,949 INFO streaming.PipeMapRed: R/W/S=1000000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:37,002 INFO streaming.PipeMapRed: R/W/S=1100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:37,068 INFO streaming.PipeMapRed: R/W/S=1200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:37,131 INFO streaming.PipeMapRed: R/W/S=1300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:37,194 INFO streaming.PipeMapRed: R/W/S=1400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:37,258 INFO streaming.PipeMapRed: R/W/S=1500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:37,322 INFO streaming.PipeMapRed: R/W/S=1600000/0/0 in:1600000=1600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:37,377 INFO streaming.PipeMapRed: R/W/S=1700000/0/0 in:1700000=1700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:37,443 INFO streaming.PipeMapRed: R/W/S=1800000/0/0 in:1800000=1800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:37,509 INFO streaming.PipeMapRed: R/W/S=1900000/0/0 in:1900000=1900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:37,575 INFO streaming.PipeMapRed: R/W/S=2000000/0/0 in:2000000=2000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:37,642 INFO streaming.PipeMapRed: R/W/S=2100000/0/0 in:2100000=2100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:37,695 INFO streaming.PipeMapRed: R/W/S=2200000/0/0 in:2200000=2200000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:37,761 INFO streaming.PipeMapRed: R/W/S=2300000/0/0 in:2300000=2300000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:37,826 INFO streaming.PipeMapRed: R/W/S=2400000/0/0 in:2400000=2400000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:37,893 INFO streaming.PipeMapRed: R/W/S=2500000/0/0 in:2500000=2500000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:37,958 INFO streaming.PipeMapRed: R/W/S=2600000/0/0 in:2600000=2600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:38,013 INFO streaming.PipeMapRed: R/W/S=2700000/0/0 in:2700000=2700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:38,078 INFO streaming.PipeMapRed: R/W/S=2800000/0/0 in:2800000=2800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:38,144 INFO streaming.PipeMapRed: R/W/S=2900000/0/0 in:2900000=2900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:38,210 INFO streaming.PipeMapRed: R/W/S=3000000/0/0 in:3000000=3000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:38,276 INFO streaming.PipeMapRed: R/W/S=3100000/0/0 in:1550000=3100000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:38,339 INFO streaming.PipeMapRed: R/W/S=3200000/0/0 in:1600000=3200000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:38,390 INFO streaming.PipeMapRed: R/W/S=3300000/0/0 in:1650000=3300000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:38,456 INFO streaming.PipeMapRed: R/W/S=3400000/0/0 in:1700000=3400000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:38,519 INFO streaming.PipeMapRed: R/W/S=3500000/0/0 in:1750000=3500000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:38,582 INFO streaming.PipeMapRed: R/W/S=3600000/0/0 in:1800000=3600000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:38,645 INFO streaming.PipeMapRed: R/W/S=3700000/0/0 in:1850000=3700000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:38,698 INFO streaming.PipeMapRed: R/W/S=3800000/0/0 in:1900000=3800000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:38,761 INFO streaming.PipeMapRed: R/W/S=3900000/0/0 in:1950000=3900000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:38,833 INFO streaming.PipeMapRed: Records R/W=3994575/1
+2026-12-13 02:29:38,836 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:29:38,837 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:29:38,838 INFO mapred.MapTask: Finished spill 0
+2026-12-13 02:29:38,838 INFO mapred.MapTask: (RESET) equator 30458629 kv 7614652(30458608) kvi 4993224(19972896)
+2026-12-13 02:29:38,875 INFO streaming.PipeMapRed: R/W/S=4700000/4672395/0 in:522222=4700000/9 [rec/s] out:519155=4672395/9 [rec/s]
+2026-12-13 02:29:39,005 INFO streaming.PipeMapRed: R/W/S=4800000/4759755/0 in:533333=4800000/9 [rec/s] out:528861=4759755/9 [rec/s]
+2026-12-13 02:29:39,186 INFO streaming.PipeMapRed: R/W/S=4900000/4889430/0 in:544444=4900000/9 [rec/s] out:543270=4889430/9 [rec/s]
+2026-12-13 02:29:39,317 INFO streaming.PipeMapRed: R/W/S=5000000/4978155/0 in:555555=5000000/9 [rec/s] out:553128=4978155/9 [rec/s]
+2026-12-13 02:29:39,447 INFO streaming.PipeMapRed: R/W/S=5100000/5065515/0 in:566666=5100000/9 [rec/s] out:562835=5065515/9 [rec/s]
+2026-12-13 02:29:39,626 INFO streaming.PipeMapRed: R/W/S=5200000/5194005/0 in:520000=5200000/10 [rec/s] out:519402=5194027/10 [rec/s]
+2026-12-13 02:29:39,692 INFO streaming.PipeMapRed: Records R/W=5252755/5238871
+2026-12-13 02:29:39,757 INFO streaming.PipeMapRed: R/W/S=5300000/5283915/0 in:530000=5300000/10 [rec/s] out:528391=5283915/10 [rec/s]
+2026-12-13 02:29:39,888 INFO streaming.PipeMapRed: R/W/S=5400000/5371275/0 in:540000=5400000/10 [rec/s] out:537127=5371275/10 [rec/s]
+2026-12-13 02:29:40,020 INFO streaming.PipeMapRed: R/W/S=5500000/5458635/0 in:550000=5500000/10 [rec/s] out:545863=5458635/10 [rec/s]
+2026-12-13 02:29:40,202 INFO streaming.PipeMapRed: R/W/S=5600000/5588310/0 in:560000=5600000/10 [rec/s] out:558831=5588310/10 [rec/s]
+2026-12-13 02:29:40,332 INFO streaming.PipeMapRed: R/W/S=5700000/5677035/0 in:570000=5700000/10 [rec/s] out:567703=5677035/10 [rec/s]
+2026-12-13 02:29:40,457 INFO streaming.PipeMapRed: R/W/S=5800000/5765760/0 in:580000=5800000/10 [rec/s] out:576576=5765760/10 [rec/s]
+2026-12-13 02:29:40,630 INFO streaming.PipeMapRed: R/W/S=5900000/5894070/0 in:536363=5900000/11 [rec/s] out:535824=5894070/11 [rec/s]
+2026-12-13 02:29:40,755 INFO streaming.PipeMapRed: R/W/S=6000000/5983837/0 in:545454=6000000/11 [rec/s] out:543986=5983856/11 [rec/s]
+2026-12-13 02:29:40,884 INFO streaming.PipeMapRed: R/W/S=6100000/6071520/0 in:554545=6100000/11 [rec/s] out:551956=6071520/11 [rec/s]
+2026-12-13 02:29:41,009 INFO streaming.PipeMapRed: R/W/S=6200000/6158880/0 in:563636=6200000/11 [rec/s] out:559898=6158880/11 [rec/s]
+2026-12-13 02:29:41,189 INFO streaming.PipeMapRed: R/W/S=6300000/6288555/0 in:572727=6300000/11 [rec/s] out:571686=6288555/11 [rec/s]
+2026-12-13 02:29:41,315 INFO streaming.PipeMapRed: R/W/S=6400000/6377280/0 in:581818=6400000/11 [rec/s] out:579752=6377280/11 [rec/s]
+2026-12-13 02:29:41,440 INFO streaming.PipeMapRed: R/W/S=6500000/6464640/0 in:590909=6500000/11 [rec/s] out:587694=6464640/11 [rec/s]
+2026-12-13 02:29:41,494 INFO mapred.LocalJobRunner: Records R/W=5252755/5238871 > map
+2026-12-13 02:29:41,549 INFO mapreduce.Job:  map 12% reduce 0%
+2026-12-13 02:29:41,637 INFO streaming.PipeMapRed: R/W/S=6600000/6592950/0 in:550000=6600000/12 [rec/s] out:549412=6592950/12 [rec/s]
+2026-12-13 02:29:41,777 INFO streaming.PipeMapRed: R/W/S=6700000/6681675/0 in:558333=6700000/12 [rec/s] out:556806=6681675/12 [rec/s]
+2026-12-13 02:29:41,917 INFO streaming.PipeMapRed: R/W/S=6800000/6770400/0 in:566666=6800000/12 [rec/s] out:564200=6770400/12 [rec/s]
+2026-12-13 02:29:42,059 INFO streaming.PipeMapRed: R/W/S=6900000/6857760/0 in:575000=6900000/12 [rec/s] out:571480=6857760/12 [rec/s]
+2026-12-13 02:29:42,255 INFO streaming.PipeMapRed: R/W/S=7000000/6987435/0 in:583333=7000000/12 [rec/s] out:582286=6987435/12 [rec/s]
+2026-12-13 02:29:42,392 INFO streaming.PipeMapRed: R/W/S=7100000/7076160/0 in:591666=7100000/12 [rec/s] out:589680=7076160/12 [rec/s]
+2026-12-13 02:29:42,519 INFO streaming.PipeMapRed: R/W/S=7200000/7163520/0 in:600000=7200000/12 [rec/s] out:596960=7163520/12 [rec/s]
+2026-12-13 02:29:42,702 INFO streaming.PipeMapRed: R/W/S=7300000/7291830/0 in:561538=7300000/13 [rec/s] out:560910=7291830/13 [rec/s]
+2026-12-13 02:29:42,836 INFO streaming.PipeMapRed: R/W/S=7400000/7381920/0 in:569230=7400000/13 [rec/s] out:567840=7381920/13 [rec/s]
+2026-12-13 02:29:42,974 INFO streaming.PipeMapRed: R/W/S=7500000/7469280/0 in:576923=7500000/13 [rec/s] out:574560=7469280/13 [rec/s]
+2026-12-13 02:29:43,115 INFO streaming.PipeMapRed: R/W/S=7600000/7556640/0 in:584615=7600000/13 [rec/s] out:581280=7556640/13 [rec/s]
+2026-12-13 02:29:43,311 INFO streaming.PipeMapRed: R/W/S=7700000/7686315/0 in:592307=7700000/13 [rec/s] out:591255=7686315/13 [rec/s]
+2026-12-13 02:29:43,451 INFO streaming.PipeMapRed: R/W/S=7800000/7775040/0 in:600000=7800000/13 [rec/s] out:598080=7775040/13 [rec/s]
+2026-12-13 02:29:43,581 INFO streaming.PipeMapRed: R/W/S=7900000/7862400/0 in:564285=7900000/14 [rec/s] out:561600=7862400/14 [rec/s]
+2026-12-13 02:29:43,756 INFO mapred.MapTask: Spilling map output
+2026-12-13 02:29:43,756 INFO mapred.MapTask: bufstart = 30458629; bufend = 50431504; bufvoid = 104857600
+2026-12-13 02:29:43,756 INFO mapred.MapTask: kvstart = 7614652(30458608); kvend = 17850756(71403024); length = 15978297/6553600
+2026-12-13 02:29:43,756 INFO mapred.MapTask: (EQUATOR) 60917256 kvi 15229308(60917232)
+2026-12-13 02:29:43,760 INFO streaming.PipeMapRed: R/W/S=8000000/7990710/0 in:571428=8000000/14 [rec/s] out:570765=7990710/14 [rec/s]
+2026-12-13 02:29:43,895 INFO streaming.PipeMapRed: R/W/S=8100000/8080800/0 in:578571=8100000/14 [rec/s] out:577200=8080800/14 [rec/s]
+2026-12-13 02:29:44,032 INFO streaming.PipeMapRed: R/W/S=8200000/8168160/0 in:585714=8200000/14 [rec/s] out:583440=8168160/14 [rec/s]
+2026-12-13 02:29:44,169 INFO streaming.PipeMapRed: R/W/S=8300000/8255520/0 in:592857=8300000/14 [rec/s] out:589680=8255520/14 [rec/s]
+2026-12-13 02:29:44,404 INFO streaming.PipeMapRed: R/W/S=8400000/8385195/0 in:600000=8400000/14 [rec/s] out:598942=8385195/14 [rec/s]
+2026-12-13 02:29:44,540 INFO streaming.PipeMapRed: R/W/S=8500000/8473920/0 in:607142=8500000/14 [rec/s] out:605280=8473920/14 [rec/s]
+2026-12-13 02:29:44,682 INFO streaming.PipeMapRed: R/W/S=8600000/8561280/0 in:573333=8600000/15 [rec/s] out:570752=8561280/15 [rec/s]
+2026-12-13 02:29:44,816 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\reducer.py]
+2026-12-13 02:29:44,817 INFO Configuration.deprecation: mapred.skip.reduce.auto.incr.proc.count is deprecated. Instead, use mapreduce.reduce.skip.proc-count.auto-incr
+2026-12-13 02:29:44,825 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:44,825 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:44,825 INFO streaming.PipeMapRed: R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:44,826 INFO streaming.PipeMapRed: R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:44,830 INFO streaming.PipeMapRed: R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:44,921 INFO streaming.PipeMapRed: R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:44,986 INFO streaming.PipeMapRed: R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:45,051 INFO streaming.PipeMapRed: R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:45,113 INFO streaming.PipeMapRed: R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:45,175 INFO streaming.PipeMapRed: R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:45,224 INFO streaming.PipeMapRed: R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:45,285 INFO streaming.PipeMapRed: R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:45,347 INFO streaming.PipeMapRed: R/W/S=800000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:45,408 INFO streaming.PipeMapRed: R/W/S=900000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:45,470 INFO streaming.PipeMapRed: R/W/S=1000000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:45,521 INFO streaming.PipeMapRed: R/W/S=1100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:45,585 INFO streaming.PipeMapRed: R/W/S=1200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:45,646 INFO streaming.PipeMapRed: R/W/S=1300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:45,708 INFO streaming.PipeMapRed: R/W/S=1400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:45,769 INFO streaming.PipeMapRed: R/W/S=1500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:45,831 INFO streaming.PipeMapRed: R/W/S=1600000/0/0 in:1600000=1600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:45,883 INFO streaming.PipeMapRed: R/W/S=1700000/0/0 in:1700000=1700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:45,948 INFO streaming.PipeMapRed: R/W/S=1800000/0/0 in:1800000=1800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:46,014 INFO streaming.PipeMapRed: R/W/S=1900000/0/0 in:1900000=1900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:46,080 INFO streaming.PipeMapRed: R/W/S=2000000/0/0 in:2000000=2000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:46,145 INFO streaming.PipeMapRed: R/W/S=2100000/0/0 in:2100000=2100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:46,196 INFO streaming.PipeMapRed: R/W/S=2200000/0/0 in:2200000=2200000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:46,261 INFO streaming.PipeMapRed: R/W/S=2300000/0/0 in:2300000=2300000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:46,325 INFO streaming.PipeMapRed: R/W/S=2400000/0/0 in:2400000=2400000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:46,389 INFO streaming.PipeMapRed: R/W/S=2500000/0/0 in:2500000=2500000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:46,454 INFO streaming.PipeMapRed: R/W/S=2600000/0/0 in:2600000=2600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:46,506 INFO streaming.PipeMapRed: R/W/S=2700000/0/0 in:2700000=2700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:46,571 INFO streaming.PipeMapRed: R/W/S=2800000/0/0 in:2800000=2800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:46,635 INFO streaming.PipeMapRed: R/W/S=2900000/0/0 in:2900000=2900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:46,699 INFO streaming.PipeMapRed: R/W/S=3000000/0/0 in:3000000=3000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:46,764 INFO streaming.PipeMapRed: R/W/S=3100000/0/0 in:3100000=3100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:46,826 INFO streaming.PipeMapRed: R/W/S=3200000/0/0 in:1600000=3200000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:46,876 INFO streaming.PipeMapRed: R/W/S=3300000/0/0 in:1650000=3300000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:46,939 INFO streaming.PipeMapRed: R/W/S=3400000/0/0 in:1700000=3400000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:47,003 INFO streaming.PipeMapRed: R/W/S=3500000/0/0 in:1750000=3500000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:47,067 INFO streaming.PipeMapRed: R/W/S=3600000/0/0 in:1800000=3600000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:47,129 INFO streaming.PipeMapRed: R/W/S=3700000/0/0 in:1850000=3700000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:47,180 INFO streaming.PipeMapRed: R/W/S=3800000/0/0 in:1900000=3800000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:47,243 INFO streaming.PipeMapRed: R/W/S=3900000/0/0 in:1950000=3900000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:47,313 INFO streaming.PipeMapRed: Records R/W=3994575/1
+2026-12-13 02:29:47,317 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:29:47,318 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:29:47,318 INFO mapred.MapTask: Finished spill 1
+2026-12-13 02:29:47,318 INFO mapred.MapTask: (RESET) equator 60917256 kv 15229308(60917232) kvi 12607880(50431520)
+2026-12-13 02:29:47,385 INFO streaming.PipeMapRed: R/W/S=8700000/8690955/0 in:511764=8700000/17 [rec/s] out:511232=8690955/17 [rec/s]
+2026-12-13 02:29:47,497 INFO mapred.LocalJobRunner: Records R/W=3994575/1 > map
+2026-12-13 02:29:47,524 INFO streaming.PipeMapRed: R/W/S=8800000/8779680/0 in:517647=8800000/17 [rec/s] out:516451=8779680/17 [rec/s]
+2026-12-13 02:29:47,622 INFO mapreduce.Job:  map 16% reduce 0%
+2026-12-13 02:29:47,660 INFO streaming.PipeMapRed: R/W/S=8900000/8867040/0 in:494444=8900000/18 [rec/s] out:492613=8867040/18 [rec/s]
+2026-12-13 02:29:47,788 INFO streaming.PipeMapRed: R/W/S=9000000/8954400/0 in:500000=9000000/18 [rec/s] out:497466=8954400/18 [rec/s]
+2026-12-13 02:29:47,976 INFO streaming.PipeMapRed: R/W/S=9100000/9084557/0 in:505555=9100000/18 [rec/s] out:504698=9084580/18 [rec/s]
+2026-12-13 02:29:48,125 INFO streaming.PipeMapRed: R/W/S=9200000/9172800/0 in:511111=9200000/18 [rec/s] out:509600=9172800/18 [rec/s]
+2026-12-13 02:29:48,254 INFO streaming.PipeMapRed: R/W/S=9300000/9260160/0 in:516666=9300000/18 [rec/s] out:514453=9260160/18 [rec/s]
+2026-12-13 02:29:48,442 INFO streaming.PipeMapRed: R/W/S=9400000/9389835/0 in:522222=9400000/18 [rec/s] out:521657=9389835/18 [rec/s]
+2026-12-13 02:29:48,575 INFO streaming.PipeMapRed: R/W/S=9500000/9478560/0 in:527777=9500000/18 [rec/s] out:526586=9478560/18 [rec/s]
+2026-12-13 02:29:48,706 INFO streaming.PipeMapRed: R/W/S=9600000/9565920/0 in:505263=9600000/19 [rec/s] out:503469=9565920/19 [rec/s]
+2026-12-13 02:29:48,889 INFO streaming.PipeMapRed: R/W/S=9700000/9694230/0 in:510526=9700000/19 [rec/s] out:510222=9694230/19 [rec/s]
+2026-12-13 02:29:49,025 INFO streaming.PipeMapRed: R/W/S=9800000/9784320/0 in:515789=9800000/19 [rec/s] out:514964=9784320/19 [rec/s]
+2026-12-13 02:29:49,156 INFO streaming.PipeMapRed: R/W/S=9900000/9871680/0 in:521052=9900000/19 [rec/s] out:519562=9871680/19 [rec/s]
+2026-12-13 02:29:49,287 INFO streaming.PipeMapRed: R/W/S=10000000/9959040/0 in:526315=10000000/19 [rec/s] out:524160=9959040/19 [rec/s]
+2026-12-13 02:29:49,471 INFO streaming.PipeMapRed: R/W/S=10100000/10088715/0 in:531578=10100000/19 [rec/s] out:530985=10088715/19 [rec/s]
+2026-12-13 02:29:49,603 INFO streaming.PipeMapRed: R/W/S=10200000/10177440/0 in:510000=10200000/20 [rec/s] out:508872=10177440/20 [rec/s]
+2026-12-13 02:29:49,693 INFO streaming.PipeMapRed: Records R/W=10267268/10236136
+2026-12-13 02:29:49,735 INFO streaming.PipeMapRed: R/W/S=10300000/10264800/0 in:515000=10300000/20 [rec/s] out:513240=10264800/20 [rec/s]
+2026-12-13 02:29:49,918 INFO streaming.PipeMapRed: R/W/S=10400000/10393359/0 in:520000=10400000/20 [rec/s] out:519668=10393379/20 [rec/s]
+2026-12-13 02:29:50,054 INFO streaming.PipeMapRed: R/W/S=10500000/10483200/0 in:525000=10500000/20 [rec/s] out:524160=10483200/20 [rec/s]
+2026-12-13 02:29:50,185 INFO streaming.PipeMapRed: R/W/S=10600000/10570560/0 in:530000=10600000/20 [rec/s] out:528528=10570560/20 [rec/s]
+2026-12-13 02:29:50,317 INFO streaming.PipeMapRed: R/W/S=10700000/10657920/0 in:535000=10700000/20 [rec/s] out:532896=10657920/20 [rec/s]
+2026-12-13 02:29:50,501 INFO streaming.PipeMapRed: R/W/S=10800000/10787595/0 in:540000=10800000/20 [rec/s] out:539379=10787595/20 [rec/s]
+2026-12-13 02:29:50,633 INFO streaming.PipeMapRed: R/W/S=10900000/10876320/0 in:519047=10900000/21 [rec/s] out:517920=10876320/21 [rec/s]
+2026-12-13 02:29:50,765 INFO streaming.PipeMapRed: R/W/S=11000000/10963680/0 in:523809=11000000/21 [rec/s] out:522080=10963680/21 [rec/s]
+2026-12-13 02:29:50,944 INFO streaming.PipeMapRed: R/W/S=11100000/11093355/0 in:528571=11100000/21 [rec/s] out:528255=11093355/21 [rec/s]
+2026-12-13 02:29:51,077 INFO streaming.PipeMapRed: R/W/S=11200000/11182080/0 in:533333=11200000/21 [rec/s] out:532480=11182080/21 [rec/s]
+2026-12-13 02:29:51,204 INFO streaming.PipeMapRed: R/W/S=11300000/11269440/0 in:538095=11300000/21 [rec/s] out:536640=11269440/21 [rec/s]
+2026-12-13 02:29:51,331 INFO streaming.PipeMapRed: R/W/S=11400000/11356800/0 in:542857=11400000/21 [rec/s] out:540800=11356800/21 [rec/s]
+2026-12-13 02:29:51,508 INFO streaming.PipeMapRed: R/W/S=11500000/11487840/0 in:547619=11500000/21 [rec/s] out:547040=11487840/21 [rec/s]
+2026-12-13 02:29:51,633 INFO streaming.PipeMapRed: R/W/S=11600000/11576565/0 in:527272=11600000/22 [rec/s] out:526207=11576565/22 [rec/s]
+2026-12-13 02:29:51,758 INFO streaming.PipeMapRed: R/W/S=11700000/11663925/0 in:531818=11700000/22 [rec/s] out:530178=11663925/22 [rec/s]
+2026-12-13 02:29:51,937 INFO streaming.PipeMapRed: R/W/S=11800000/11792235/0 in:536363=11800000/22 [rec/s] out:536010=11792235/22 [rec/s]
+2026-12-13 02:29:52,071 INFO streaming.PipeMapRed: R/W/S=11900000/11882325/0 in:540909=11900000/22 [rec/s] out:540105=11882325/22 [rec/s]
+2026-12-13 02:29:52,196 INFO streaming.PipeMapRed: R/W/S=12000000/11969685/0 in:545454=12000000/22 [rec/s] out:544076=11969685/22 [rec/s]
+2026-12-13 02:29:52,218 INFO mapred.MapTask: Spilling map output
+2026-12-13 02:29:52,218 INFO mapred.MapTask: bufstart = 60917256; bufend = 80890131; bufvoid = 104857600
+2026-12-13 02:29:52,218 INFO mapred.MapTask: kvstart = 15229308(60917232); kvend = 25465412(101861648); length = 15978297/6553600
+2026-12-13 02:29:52,218 INFO mapred.MapTask: (EQUATOR) 91375881 kvi 22843964(91375856)
+2026-12-13 02:29:52,335 INFO streaming.PipeMapRed: R/W/S=12100000/12057045/0 in:550000=12100000/22 [rec/s] out:548047=12057045/22 [rec/s]
+2026-12-13 02:29:52,537 INFO streaming.PipeMapRed: R/W/S=12200000/12188085/0 in:554545=12200000/22 [rec/s] out:554003=12188085/22 [rec/s]
+2026-12-13 02:29:52,681 INFO streaming.PipeMapRed: R/W/S=12300000/12275445/0 in:534782=12300000/23 [rec/s] out:533715=12275445/23 [rec/s]
+2026-12-13 02:29:52,822 INFO streaming.PipeMapRed: R/W/S=12400000/12362805/0 in:539130=12400000/23 [rec/s] out:537513=12362805/23 [rec/s]
+2026-12-13 02:29:53,022 INFO streaming.PipeMapRed: R/W/S=12500000/12491660/0 in:543478=12500000/23 [rec/s] out:543115=12491666/23 [rec/s]
+2026-12-13 02:29:53,203 INFO streaming.PipeMapRed: R/W/S=12600000/12579840/0 in:547826=12600000/23 [rec/s] out:546949=12579840/23 [rec/s]
+2026-12-13 02:29:53,325 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\reducer.py]
+2026-12-13 02:29:53,334 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:53,334 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:53,334 INFO streaming.PipeMapRed: R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:53,335 INFO streaming.PipeMapRed: R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:53,338 INFO streaming.PipeMapRed: R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:53,430 INFO streaming.PipeMapRed: R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:53,498 INFO streaming.PipeMapRed: R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:53,505 INFO mapred.LocalJobRunner: Records R/W=10267268/10236136 > map
+2026-12-13 02:29:53,565 INFO streaming.PipeMapRed: R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:53,630 INFO streaming.PipeMapRed: R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:53,694 INFO mapreduce.Job:  map 23% reduce 0%
+2026-12-13 02:29:53,696 INFO streaming.PipeMapRed: R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:53,748 INFO streaming.PipeMapRed: R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:53,813 INFO streaming.PipeMapRed: R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:53,879 INFO streaming.PipeMapRed: R/W/S=800000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:53,944 INFO streaming.PipeMapRed: R/W/S=900000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:54,011 INFO streaming.PipeMapRed: R/W/S=1000000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:54,066 INFO streaming.PipeMapRed: R/W/S=1100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:54,134 INFO streaming.PipeMapRed: R/W/S=1200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:54,200 INFO streaming.PipeMapRed: R/W/S=1300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:54,268 INFO streaming.PipeMapRed: R/W/S=1400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:29:54,335 INFO streaming.PipeMapRed: R/W/S=1500000/0/0 in:1500000=1500000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:54,401 INFO streaming.PipeMapRed: R/W/S=1600000/0/0 in:1600000=1600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:54,456 INFO streaming.PipeMapRed: R/W/S=1700000/0/0 in:1700000=1700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:54,525 INFO streaming.PipeMapRed: R/W/S=1800000/0/0 in:1800000=1800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:54,596 INFO streaming.PipeMapRed: R/W/S=1900000/0/0 in:1900000=1900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:54,666 INFO streaming.PipeMapRed: R/W/S=2000000/0/0 in:2000000=2000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:54,735 INFO streaming.PipeMapRed: R/W/S=2100000/0/0 in:2100000=2100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:54,789 INFO streaming.PipeMapRed: R/W/S=2200000/0/0 in:2200000=2200000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:54,859 INFO streaming.PipeMapRed: R/W/S=2300000/0/0 in:2300000=2300000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:54,927 INFO streaming.PipeMapRed: R/W/S=2400000/0/0 in:2400000=2400000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:54,996 INFO streaming.PipeMapRed: R/W/S=2500000/0/0 in:2500000=2500000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:55,066 INFO streaming.PipeMapRed: R/W/S=2600000/0/0 in:2600000=2600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:55,122 INFO streaming.PipeMapRed: R/W/S=2700000/0/0 in:2700000=2700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:55,190 INFO streaming.PipeMapRed: R/W/S=2800000/0/0 in:2800000=2800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:55,260 INFO streaming.PipeMapRed: R/W/S=2900000/0/0 in:2900000=2900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:55,328 INFO streaming.PipeMapRed: R/W/S=3000000/0/0 in:3000000=3000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:29:55,395 INFO streaming.PipeMapRed: R/W/S=3100000/0/0 in:1550000=3100000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:55,462 INFO streaming.PipeMapRed: R/W/S=3200000/0/0 in:1600000=3200000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:55,514 INFO streaming.PipeMapRed: R/W/S=3300000/0/0 in:1650000=3300000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:55,582 INFO streaming.PipeMapRed: R/W/S=3400000/0/0 in:1700000=3400000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:55,647 INFO streaming.PipeMapRed: R/W/S=3500000/0/0 in:1750000=3500000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:55,713 INFO streaming.PipeMapRed: R/W/S=3600000/0/0 in:1800000=3600000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:55,778 INFO streaming.PipeMapRed: R/W/S=3700000/0/0 in:1850000=3700000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:55,833 INFO streaming.PipeMapRed: R/W/S=3800000/0/0 in:1900000=3800000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:55,902 INFO streaming.PipeMapRed: R/W/S=3900000/0/0 in:1950000=3900000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:29:55,981 INFO streaming.PipeMapRed: Records R/W=3994575/1
+2026-12-13 02:29:55,984 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:29:55,985 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:29:55,986 INFO mapred.MapTask: Finished spill 2
+2026-12-13 02:29:55,986 INFO mapred.MapTask: (RESET) equator 91375881 kv 22843964(91375856) kvi 20222540(80890160)
+2026-12-13 02:29:56,030 INFO streaming.PipeMapRed: R/W/S=12700000/12668565/0 in:488461=12700000/26 [rec/s] out:487252=12668565/26 [rec/s]
+2026-12-13 02:29:56,165 INFO streaming.PipeMapRed: R/W/S=12800000/12755925/0 in:492307=12800000/26 [rec/s] out:490612=12755925/26 [rec/s]
+2026-12-13 02:29:56,361 INFO streaming.PipeMapRed: R/W/S=12900000/12885600/0 in:496153=12900000/26 [rec/s] out:495600=12885600/26 [rec/s]
+2026-12-13 02:29:56,500 INFO streaming.PipeMapRed: R/W/S=13000000/12974325/0 in:500000=13000000/26 [rec/s] out:499012=12974325/26 [rec/s]
+2026-12-13 02:29:56,639 INFO streaming.PipeMapRed: R/W/S=13100000/13061685/0 in:485185=13100000/27 [rec/s] out:483766=13061685/27 [rec/s]
+2026-12-13 02:29:56,833 INFO streaming.PipeMapRed: R/W/S=13200000/13189995/0 in:488888=13200000/27 [rec/s] out:488518=13189995/27 [rec/s]
+2026-12-13 02:29:56,974 INFO streaming.PipeMapRed: R/W/S=13300000/13280085/0 in:492592=13300000/27 [rec/s] out:491855=13280085/27 [rec/s]
+2026-12-13 02:29:57,117 INFO streaming.PipeMapRed: R/W/S=13400000/13367445/0 in:496296=13400000/27 [rec/s] out:495090=13367445/27 [rec/s]
+2026-12-13 02:29:57,256 INFO streaming.PipeMapRed: R/W/S=13500000/13454805/0 in:500000=13500000/27 [rec/s] out:498326=13454805/27 [rec/s]
+2026-12-13 02:29:57,453 INFO streaming.PipeMapRed: R/W/S=13600000/13584480/0 in:503703=13600000/27 [rec/s] out:503128=13584480/27 [rec/s]
+2026-12-13 02:29:57,593 INFO streaming.PipeMapRed: R/W/S=13700000/13673205/0 in:489285=13700000/28 [rec/s] out:488328=13673205/28 [rec/s]
+2026-12-13 02:29:57,732 INFO streaming.PipeMapRed: R/W/S=13800000/13760565/0 in:492857=13800000/28 [rec/s] out:491448=13760565/28 [rec/s]
+2026-12-13 02:29:57,911 INFO streaming.PipeMapRed: R/W/S=13900000/13890240/0 in:496428=13900000/28 [rec/s] out:496080=13890240/28 [rec/s]
+2026-12-13 02:29:58,048 INFO streaming.PipeMapRed: R/W/S=14000000/13978965/0 in:500000=14000000/28 [rec/s] out:499248=13978965/28 [rec/s]
+2026-12-13 02:29:58,176 INFO streaming.PipeMapRed: R/W/S=14100000/14066325/0 in:503571=14100000/28 [rec/s] out:502368=14066325/28 [rec/s]
+2026-12-13 02:29:58,366 INFO streaming.PipeMapRed: R/W/S=14200000/14194635/0 in:507142=14200000/28 [rec/s] out:506951=14194635/28 [rec/s]
+2026-12-13 02:29:58,499 INFO streaming.PipeMapRed: R/W/S=14300000/14283650/0 in:510714=14300000/28 [rec/s] out:510131=14283668/28 [rec/s]
+2026-12-13 02:29:58,629 INFO streaming.PipeMapRed: R/W/S=14400000/14372085/0 in:496551=14400000/29 [rec/s] out:495589=14372085/29 [rec/s]
+2026-12-13 02:29:58,761 INFO streaming.PipeMapRed: R/W/S=14500000/14459445/0 in:500000=14500000/29 [rec/s] out:498601=14459445/29 [rec/s]
+2026-12-13 02:29:58,939 INFO streaming.PipeMapRed: R/W/S=14600000/14589120/0 in:503448=14600000/29 [rec/s] out:503073=14589120/29 [rec/s]
+2026-12-13 02:29:59,068 INFO streaming.PipeMapRed: R/W/S=14700000/14677845/0 in:506896=14700000/29 [rec/s] out:506132=14677845/29 [rec/s]
+2026-12-13 02:29:59,198 INFO streaming.PipeMapRed: R/W/S=14800000/14765205/0 in:510344=14800000/29 [rec/s] out:509145=14765205/29 [rec/s]
+2026-12-13 02:29:59,381 INFO streaming.PipeMapRed: R/W/S=14900000/14893515/0 in:513793=14900000/29 [rec/s] out:513569=14893515/29 [rec/s]
+2026-12-13 02:29:59,509 INFO mapred.LocalJobRunner: Records R/W=3994575/1 > map
+2026-12-13 02:29:59,520 INFO streaming.PipeMapRed: R/W/S=15000000/14983605/0 in:517241=15000000/29 [rec/s] out:516676=14983605/29 [rec/s]
+2026-12-13 02:29:59,660 INFO streaming.PipeMapRed: R/W/S=15100000/15070965/0 in:503333=15100000/30 [rec/s] out:502365=15070965/30 [rec/s]
+2026-12-13 02:29:59,694 INFO streaming.PipeMapRed: Records R/W=15116914/15092806
+2026-12-13 02:29:59,763 INFO mapreduce.Job:  map 28% reduce 0%
+2026-12-13 02:29:59,799 INFO streaming.PipeMapRed: R/W/S=15200000/15158325/0 in:506666=15200000/30 [rec/s] out:505277=15158325/30 [rec/s]
+2026-12-13 02:29:59,994 INFO streaming.PipeMapRed: R/W/S=15300000/15288000/0 in:510000=15300000/30 [rec/s] out:509600=15288000/30 [rec/s]
+2026-12-13 02:30:00,180 INFO streaming.PipeMapRed: R/W/S=15400000/15376725/0 in:513333=15400000/30 [rec/s] out:512557=15376725/30 [rec/s]
+2026-12-13 02:30:00,322 INFO streaming.PipeMapRed: R/W/S=15500000/15464085/0 in:516666=15500000/30 [rec/s] out:515469=15464085/30 [rec/s]
+2026-12-13 02:30:00,517 INFO streaming.PipeMapRed: R/W/S=15600000/15593616/0 in:520000=15600000/30 [rec/s] out:519789=15593675/30 [rec/s]
+2026-12-13 02:30:00,656 INFO streaming.PipeMapRed: R/W/S=15700000/15682485/0 in:506451=15700000/31 [rec/s] out:505886=15682485/31 [rec/s]
+2026-12-13 02:30:00,797 INFO streaming.PipeMapRed: R/W/S=15800000/15769845/0 in:509677=15800000/31 [rec/s] out:508704=15769845/31 [rec/s]
+2026-12-13 02:30:00,936 INFO streaming.PipeMapRed: R/W/S=15900000/15857205/0 in:512903=15900000/31 [rec/s] out:511522=15857205/31 [rec/s]
+2026-12-13 02:30:01,121 INFO mapred.MapTask: Spilling map output
+2026-12-13 02:30:01,121 INFO mapred.MapTask: bufstart = 91375881; bufend = 6491156; bufvoid = 104857600
+2026-12-13 02:30:01,121 INFO mapred.MapTask: kvstart = 22843964(91375856); kvend = 6865668(27462672); length = 15978297/6553600
+2026-12-13 02:30:01,121 INFO mapred.MapTask: (EQUATOR) 16976906 kvi 4244220(16976880)
+2026-12-13 02:30:01,136 INFO streaming.PipeMapRed: R/W/S=16000000/15988245/0 in:516129=16000000/31 [rec/s] out:515749=15988245/31 [rec/s]
+2026-12-13 02:30:01,286 INFO streaming.PipeMapRed: R/W/S=16100000/16075605/0 in:519354=16100000/31 [rec/s] out:518567=16075605/31 [rec/s]
+2026-12-13 02:30:01,503 INFO streaming.PipeMapRed: R/W/S=16200000/16162965/0 in:522580=16200000/31 [rec/s] out:521385=16162965/31 [rec/s]
+2026-12-13 02:30:01,702 INFO streaming.PipeMapRed: R/W/S=16300000/16292640/0 in:509375=16300000/32 [rec/s] out:509145=16292640/32 [rec/s]
+2026-12-13 02:30:01,843 INFO streaming.PipeMapRed: R/W/S=16400000/16381365/0 in:512500=16400000/32 [rec/s] out:511917=16381365/32 [rec/s]
+2026-12-13 02:30:01,988 INFO streaming.PipeMapRed: R/W/S=16500000/16468725/0 in:515625=16500000/32 [rec/s] out:514647=16468725/32 [rec/s]
+2026-12-13 02:30:02,157 INFO streaming.PipeMapRed: R/W/S=16600000/16556085/0 in:518750=16600000/32 [rec/s] out:517377=16556085/32 [rec/s]
+2026-12-13 02:30:02,333 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\reducer.py]
+2026-12-13 02:30:02,341 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:02,341 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:02,341 INFO streaming.PipeMapRed: R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:02,342 INFO streaming.PipeMapRed: R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:02,344 INFO streaming.PipeMapRed: R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:02,430 INFO streaming.PipeMapRed: R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:02,493 INFO streaming.PipeMapRed: R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:02,555 INFO streaming.PipeMapRed: R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:02,616 INFO streaming.PipeMapRed: R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:02,677 INFO streaming.PipeMapRed: R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:02,743 INFO streaming.PipeMapRed: R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:02,821 INFO streaming.PipeMapRed: R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:02,884 INFO streaming.PipeMapRed: R/W/S=800000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:02,947 INFO streaming.PipeMapRed: R/W/S=900000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:03,008 INFO streaming.PipeMapRed: R/W/S=1000000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:03,059 INFO streaming.PipeMapRed: R/W/S=1100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:03,124 INFO streaming.PipeMapRed: R/W/S=1200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:03,187 INFO streaming.PipeMapRed: R/W/S=1300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:03,249 INFO streaming.PipeMapRed: R/W/S=1400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:03,311 INFO streaming.PipeMapRed: R/W/S=1500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:03,375 INFO streaming.PipeMapRed: R/W/S=1600000/0/0 in:1600000=1600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:03,430 INFO streaming.PipeMapRed: R/W/S=1700000/0/0 in:1700000=1700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:03,494 INFO streaming.PipeMapRed: R/W/S=1800000/0/0 in:1800000=1800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:03,559 INFO streaming.PipeMapRed: R/W/S=1900000/0/0 in:1900000=1900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:03,624 INFO streaming.PipeMapRed: R/W/S=2000000/0/0 in:2000000=2000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:03,688 INFO streaming.PipeMapRed: R/W/S=2100000/0/0 in:2100000=2100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:03,738 INFO streaming.PipeMapRed: R/W/S=2200000/0/0 in:2200000=2200000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:03,802 INFO streaming.PipeMapRed: R/W/S=2300000/0/0 in:2300000=2300000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:03,864 INFO streaming.PipeMapRed: R/W/S=2400000/0/0 in:2400000=2400000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:03,929 INFO streaming.PipeMapRed: R/W/S=2500000/0/0 in:2500000=2500000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:03,992 INFO streaming.PipeMapRed: R/W/S=2600000/0/0 in:2600000=2600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:04,043 INFO streaming.PipeMapRed: R/W/S=2700000/0/0 in:2700000=2700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:04,108 INFO streaming.PipeMapRed: R/W/S=2800000/0/0 in:2800000=2800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:04,174 INFO streaming.PipeMapRed: R/W/S=2900000/0/0 in:2900000=2900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:04,238 INFO streaming.PipeMapRed: R/W/S=3000000/0/0 in:3000000=3000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:04,302 INFO streaming.PipeMapRed: R/W/S=3100000/0/0 in:3100000=3100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:04,364 INFO streaming.PipeMapRed: R/W/S=3200000/0/0 in:1600000=3200000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:04,414 INFO streaming.PipeMapRed: R/W/S=3300000/0/0 in:1650000=3300000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:04,478 INFO streaming.PipeMapRed: R/W/S=3400000/0/0 in:1700000=3400000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:04,539 INFO streaming.PipeMapRed: R/W/S=3500000/0/0 in:1750000=3500000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:04,600 INFO streaming.PipeMapRed: R/W/S=3600000/0/0 in:1800000=3600000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:04,661 INFO streaming.PipeMapRed: R/W/S=3700000/0/0 in:1850000=3700000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:04,711 INFO streaming.PipeMapRed: R/W/S=3800000/0/0 in:1900000=3800000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:04,773 INFO streaming.PipeMapRed: R/W/S=3900000/0/0 in:1950000=3900000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:04,842 INFO streaming.PipeMapRed: Records R/W=3994575/1
+2026-12-13 02:30:04,846 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:30:04,847 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:30:04,847 INFO mapred.MapTask: Finished spill 3
+2026-12-13 02:30:04,847 INFO mapred.MapTask: (RESET) equator 16976906 kv 4244220(16976880) kvi 1622796(6491184)
+2026-12-13 02:30:04,923 INFO streaming.PipeMapRed: R/W/S=16700000/16687125/0 in:477142=16700000/35 [rec/s] out:476775=16687125/35 [rec/s]
+2026-12-13 02:30:05,057 INFO streaming.PipeMapRed: R/W/S=16800000/16774485/0 in:480000=16800000/35 [rec/s] out:479271=16774485/35 [rec/s]
+2026-12-13 02:30:05,188 INFO streaming.PipeMapRed: R/W/S=16900000/16861845/0 in:482857=16900000/35 [rec/s] out:481767=16861845/35 [rec/s]
+2026-12-13 02:30:05,371 INFO streaming.PipeMapRed: R/W/S=17000000/16991520/0 in:485714=17000000/35 [rec/s] out:485472=16991520/35 [rec/s]
+2026-12-13 02:30:05,500 INFO streaming.PipeMapRed: R/W/S=17100000/17081610/0 in:488571=17100000/35 [rec/s] out:488046=17081610/35 [rec/s]
+2026-12-13 02:30:05,517 INFO mapred.LocalJobRunner: Records R/W=3994575/1 > map
+2026-12-13 02:30:05,626 INFO streaming.PipeMapRed: R/W/S=17200000/17168970/0 in:477777=17200000/36 [rec/s] out:476915=17168970/36 [rec/s]
+2026-12-13 02:30:05,752 INFO streaming.PipeMapRed: R/W/S=17300000/17256330/0 in:480555=17300000/36 [rec/s] out:479342=17256330/36 [rec/s]
+2026-12-13 02:30:05,850 INFO mapreduce.Job:  map 32% reduce 0%
+2026-12-13 02:30:05,927 INFO streaming.PipeMapRed: R/W/S=17400000/17386005/0 in:483333=17400000/36 [rec/s] out:482944=17386005/36 [rec/s]
+2026-12-13 02:30:06,056 INFO streaming.PipeMapRed: R/W/S=17500000/17474730/0 in:486111=17500000/36 [rec/s] out:485409=17474730/36 [rec/s]
+2026-12-13 02:30:06,181 INFO streaming.PipeMapRed: R/W/S=17600000/17562090/0 in:488888=17600000/36 [rec/s] out:487835=17562090/36 [rec/s]
+2026-12-13 02:30:06,359 INFO streaming.PipeMapRed: R/W/S=17700000/17690400/0 in:491666=17700000/36 [rec/s] out:491400=17690400/36 [rec/s]
+2026-12-13 02:30:06,485 INFO streaming.PipeMapRed: R/W/S=17800000/17780490/0 in:494444=17800000/36 [rec/s] out:493902=17780490/36 [rec/s]
+2026-12-13 02:30:06,612 INFO streaming.PipeMapRed: R/W/S=17900000/17867850/0 in:483783=17900000/37 [rec/s] out:482914=17867850/37 [rec/s]
+2026-12-13 02:30:06,739 INFO streaming.PipeMapRed: R/W/S=18000000/17955210/0 in:486486=18000000/37 [rec/s] out:485275=17955210/37 [rec/s]
+2026-12-13 02:30:06,919 INFO streaming.PipeMapRed: R/W/S=18100000/18084885/0 in:489189=18100000/37 [rec/s] out:488780=18084885/37 [rec/s]
+2026-12-13 02:30:07,050 INFO streaming.PipeMapRed: R/W/S=18200000/18173610/0 in:491891=18200000/37 [rec/s] out:491178=18173610/37 [rec/s]
+2026-12-13 02:30:07,179 INFO streaming.PipeMapRed: R/W/S=18300000/18260970/0 in:494594=18300000/37 [rec/s] out:493539=18260970/37 [rec/s]
+2026-12-13 02:30:07,358 INFO streaming.PipeMapRed: R/W/S=18400000/18389280/0 in:497297=18400000/37 [rec/s] out:497007=18389280/37 [rec/s]
+2026-12-13 02:30:07,489 INFO streaming.PipeMapRed: R/W/S=18500000/18479370/0 in:500000=18500000/37 [rec/s] out:499442=18479370/37 [rec/s]
+2026-12-13 02:30:07,620 INFO streaming.PipeMapRed: R/W/S=18600000/18566730/0 in:489473=18600000/38 [rec/s] out:488598=18566730/38 [rec/s]
+2026-12-13 02:30:07,804 INFO streaming.PipeMapRed: R/W/S=18700000/18695040/0 in:492105=18700000/38 [rec/s] out:491974=18695040/38 [rec/s]
+2026-12-13 02:30:07,938 INFO streaming.PipeMapRed: R/W/S=18800000/18783765/0 in:494736=18800000/38 [rec/s] out:494309=18783765/38 [rec/s]
+2026-12-13 02:30:08,072 INFO streaming.PipeMapRed: R/W/S=18900000/18872490/0 in:497368=18900000/38 [rec/s] out:496644=18872490/38 [rec/s]
+2026-12-13 02:30:08,202 INFO streaming.PipeMapRed: R/W/S=19000000/18959850/0 in:500000=19000000/38 [rec/s] out:498943=18959850/38 [rec/s]
+2026-12-13 02:30:08,387 INFO streaming.PipeMapRed: R/W/S=19100000/19089525/0 in:502631=19100000/38 [rec/s] out:502355=19089525/38 [rec/s]
+2026-12-13 02:30:08,519 INFO streaming.PipeMapRed: R/W/S=19200000/19178250/0 in:505263=19200000/38 [rec/s] out:504690=19178250/38 [rec/s]
+2026-12-13 02:30:08,650 INFO streaming.PipeMapRed: R/W/S=19300000/19265610/0 in:494871=19300000/39 [rec/s] out:493990=19265610/39 [rec/s]
+2026-12-13 02:30:08,834 INFO streaming.PipeMapRed: R/W/S=19400000/19393920/0 in:497435=19400000/39 [rec/s] out:497280=19393920/39 [rec/s]
+2026-12-13 02:30:08,967 INFO streaming.PipeMapRed: R/W/S=19500000/19483283/0 in:500000=19500000/39 [rec/s] out:499571=19483299/39 [rec/s]
+2026-12-13 02:30:09,102 INFO streaming.PipeMapRed: R/W/S=19600000/19571370/0 in:502564=19600000/39 [rec/s] out:501830=19571370/39 [rec/s]
+2026-12-13 02:30:09,233 INFO streaming.PipeMapRed: R/W/S=19700000/19658730/0 in:505128=19700000/39 [rec/s] out:504070=19658730/39 [rec/s]
+2026-12-13 02:30:09,417 INFO streaming.PipeMapRed: R/W/S=19800000/19788405/0 in:507692=19800000/39 [rec/s] out:507395=19788405/39 [rec/s]
+2026-12-13 02:30:09,550 INFO streaming.PipeMapRed: R/W/S=19900000/19877130/0 in:510256=19900000/39 [rec/s] out:509670=19877130/39 [rec/s]
+2026-12-13 02:30:09,681 INFO streaming.PipeMapRed: R/W/S=20000000/19964490/0 in:500000=20000000/40 [rec/s] out:499112=19964490/40 [rec/s]
+2026-12-13 02:30:09,694 INFO mapred.MapTask: Spilling map output
+2026-12-13 02:30:09,694 INFO mapred.MapTask: bufstart = 16976906; bufend = 36949776; bufvoid = 104857600
+2026-12-13 02:30:09,694 INFO mapred.MapTask: kvstart = 4244220(16976880); kvend = 14480328(57921312); length = 15978293/6553600
+2026-12-13 02:30:09,694 INFO mapred.MapTask: (EQUATOR) 47435536 kvi 11858880(47435520)
+2026-12-13 02:30:09,695 INFO streaming.PipeMapRed: Records R/W=20010250/19973591
+2026-12-13 02:30:09,939 INFO streaming.PipeMapRed: R/W/S=20100000/20092800/0 in:502500=20100000/40 [rec/s] out:502320=20092800/40 [rec/s]
+2026-12-13 02:30:10,075 INFO streaming.PipeMapRed: R/W/S=20200000/20182890/0 in:505000=20200000/40 [rec/s] out:504572=20182890/40 [rec/s]
+2026-12-13 02:30:10,217 INFO streaming.PipeMapRed: R/W/S=20300000/20270250/0 in:507500=20300000/40 [rec/s] out:506756=20270250/40 [rec/s]
+2026-12-13 02:30:10,364 INFO streaming.PipeMapRed: R/W/S=20400000/20357610/0 in:510000=20400000/40 [rec/s] out:508940=20357610/40 [rec/s]
+2026-12-13 02:30:10,564 INFO streaming.PipeMapRed: R/W/S=20500000/20488444/0 in:512500=20500000/40 [rec/s] out:512211=20488448/40 [rec/s]
+2026-12-13 02:30:10,717 INFO streaming.PipeMapRed: R/W/S=20600000/20576010/0 in:502439=20600000/41 [rec/s] out:501853=20576010/41 [rec/s]
+2026-12-13 02:30:10,821 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\reducer.py]
+2026-12-13 02:30:10,828 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:10,828 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:10,828 INFO streaming.PipeMapRed: R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:10,828 INFO streaming.PipeMapRed: R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:10,830 INFO streaming.PipeMapRed: R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:10,917 INFO streaming.PipeMapRed: R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:10,979 INFO streaming.PipeMapRed: R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,041 INFO streaming.PipeMapRed: R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,103 INFO streaming.PipeMapRed: R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,164 INFO streaming.PipeMapRed: R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,214 INFO streaming.PipeMapRed: R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,275 INFO streaming.PipeMapRed: R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,337 INFO streaming.PipeMapRed: R/W/S=800000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,399 INFO streaming.PipeMapRed: R/W/S=900000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,460 INFO streaming.PipeMapRed: R/W/S=1000000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,511 INFO streaming.PipeMapRed: R/W/S=1100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,533 INFO mapred.LocalJobRunner: Records R/W=20010250/19973591 > map
+2026-12-13 02:30:11,576 INFO streaming.PipeMapRed: R/W/S=1200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,637 INFO streaming.PipeMapRed: R/W/S=1300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,699 INFO streaming.PipeMapRed: R/W/S=1400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,761 INFO streaming.PipeMapRed: R/W/S=1500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,823 INFO streaming.PipeMapRed: R/W/S=1600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:11,877 INFO streaming.PipeMapRed: R/W/S=1700000/0/0 in:1700000=1700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:11,897 INFO mapreduce.Job:  map 38% reduce 0%
+2026-12-13 02:30:11,943 INFO streaming.PipeMapRed: R/W/S=1800000/0/0 in:1800000=1800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:12,009 INFO streaming.PipeMapRed: R/W/S=1900000/0/0 in:1900000=1900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:12,074 INFO streaming.PipeMapRed: R/W/S=2000000/0/0 in:2000000=2000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:12,141 INFO streaming.PipeMapRed: R/W/S=2100000/0/0 in:2100000=2100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:12,194 INFO streaming.PipeMapRed: R/W/S=2200000/0/0 in:2200000=2200000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:12,260 INFO streaming.PipeMapRed: R/W/S=2300000/0/0 in:2300000=2300000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:12,325 INFO streaming.PipeMapRed: R/W/S=2400000/0/0 in:2400000=2400000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:12,390 INFO streaming.PipeMapRed: R/W/S=2500000/0/0 in:2500000=2500000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:12,457 INFO streaming.PipeMapRed: R/W/S=2600000/0/0 in:2600000=2600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:12,508 INFO streaming.PipeMapRed: R/W/S=2700000/0/0 in:2700000=2700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:12,573 INFO streaming.PipeMapRed: R/W/S=2800000/0/0 in:2800000=2800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:12,637 INFO streaming.PipeMapRed: R/W/S=2900000/0/0 in:2900000=2900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:12,702 INFO streaming.PipeMapRed: R/W/S=3000000/0/0 in:3000000=3000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:12,766 INFO streaming.PipeMapRed: R/W/S=3100000/0/0 in:3100000=3100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:12,828 INFO streaming.PipeMapRed: R/W/S=3200000/0/0 in:1600000=3200000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:12,878 INFO streaming.PipeMapRed: R/W/S=3300000/0/0 in:1650000=3300000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:12,943 INFO streaming.PipeMapRed: R/W/S=3400000/0/0 in:1700000=3400000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:13,006 INFO streaming.PipeMapRed: R/W/S=3500000/0/0 in:1750000=3500000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:13,068 INFO streaming.PipeMapRed: R/W/S=3600000/0/0 in:1800000=3600000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:13,133 INFO streaming.PipeMapRed: R/W/S=3700000/0/0 in:1850000=3700000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:13,186 INFO streaming.PipeMapRed: R/W/S=3800000/0/0 in:1900000=3800000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:13,251 INFO streaming.PipeMapRed: R/W/S=3900000/0/0 in:1950000=3900000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:13,322 INFO streaming.PipeMapRed: Records R/W=3994574/1
+2026-12-13 02:30:13,325 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:30:13,326 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:30:13,326 INFO mapred.MapTask: Finished spill 4
+2026-12-13 02:30:13,326 INFO mapred.MapTask: (RESET) equator 47435536 kv 11858880(47435520) kvi 9237448(36949792)
+2026-12-13 02:30:13,375 INFO streaming.PipeMapRed: R/W/S=20700000/20663370/0 in:481395=20700000/43 [rec/s] out:480543=20663370/43 [rec/s]
+2026-12-13 02:30:13,561 INFO streaming.PipeMapRed: R/W/S=20800000/20792153/0 in:483720=20800000/43 [rec/s] out:483538=20792171/43 [rec/s]
+2026-12-13 02:30:13,691 INFO streaming.PipeMapRed: R/W/S=20900000/20881770/0 in:475000=20900000/44 [rec/s] out:474585=20881770/44 [rec/s]
+2026-12-13 02:30:13,822 INFO streaming.PipeMapRed: R/W/S=21000000/20969130/0 in:477272=21000000/44 [rec/s] out:476571=20969130/44 [rec/s]
+2026-12-13 02:30:13,953 INFO streaming.PipeMapRed: R/W/S=21100000/21056490/0 in:479545=21100000/44 [rec/s] out:478556=21056490/44 [rec/s]
+2026-12-13 02:30:14,139 INFO streaming.PipeMapRed: R/W/S=21200000/21186165/0 in:481818=21200000/44 [rec/s] out:481503=21186165/44 [rec/s]
+2026-12-13 02:30:14,268 INFO streaming.PipeMapRed: R/W/S=21300000/21274890/0 in:484090=21300000/44 [rec/s] out:483520=21274890/44 [rec/s]
+2026-12-13 02:30:14,399 INFO streaming.PipeMapRed: R/W/S=21400000/21362250/0 in:486363=21400000/44 [rec/s] out:485505=21362250/44 [rec/s]
+2026-12-13 02:30:14,591 INFO streaming.PipeMapRed: R/W/S=21500000/21491925/0 in:477777=21500000/45 [rec/s] out:477598=21491925/45 [rec/s]
+2026-12-13 02:30:14,726 INFO streaming.PipeMapRed: R/W/S=21600000/21580650/0 in:480000=21600000/45 [rec/s] out:479570=21580650/45 [rec/s]
+2026-12-13 02:30:14,862 INFO streaming.PipeMapRed: R/W/S=21700000/21668010/0 in:482222=21700000/45 [rec/s] out:481511=21668010/45 [rec/s]
+2026-12-13 02:30:14,998 INFO streaming.PipeMapRed: R/W/S=21800000/21755370/0 in:484444=21800000/45 [rec/s] out:483452=21755370/45 [rec/s]
+2026-12-13 02:30:15,193 INFO streaming.PipeMapRed: R/W/S=21900000/21886410/0 in:486666=21900000/45 [rec/s] out:486364=21886410/45 [rec/s]
+2026-12-13 02:30:15,331 INFO streaming.PipeMapRed: R/W/S=22000000/21973770/0 in:488888=22000000/45 [rec/s] out:488306=21973770/45 [rec/s]
+2026-12-13 02:30:15,467 INFO streaming.PipeMapRed: R/W/S=22100000/22061130/0 in:491111=22100000/45 [rec/s] out:490247=22061130/45 [rec/s]
+2026-12-13 02:30:15,657 INFO streaming.PipeMapRed: R/W/S=22200000/22190805/0 in:482608=22200000/46 [rec/s] out:482408=22190805/46 [rec/s]
+2026-12-13 02:30:15,795 INFO streaming.PipeMapRed: R/W/S=22300000/22279530/0 in:484782=22300000/46 [rec/s] out:484337=22279530/46 [rec/s]
+2026-12-13 02:30:15,931 INFO streaming.PipeMapRed: R/W/S=22400000/22366890/0 in:486956=22400000/46 [rec/s] out:486236=22366890/46 [rec/s]
+2026-12-13 02:30:16,064 INFO streaming.PipeMapRed: R/W/S=22500000/22454250/0 in:489130=22500000/46 [rec/s] out:488135=22454250/46 [rec/s]
+2026-12-13 02:30:16,246 INFO streaming.PipeMapRed: R/W/S=22600000/22585290/0 in:491304=22600000/46 [rec/s] out:490984=22585290/46 [rec/s]
+2026-12-13 02:30:16,377 INFO streaming.PipeMapRed: R/W/S=22700000/22672650/0 in:493478=22700000/46 [rec/s] out:492883=22672650/46 [rec/s]
+2026-12-13 02:30:16,504 INFO streaming.PipeMapRed: R/W/S=22800000/22761375/0 in:495652=22800000/46 [rec/s] out:494812=22761375/46 [rec/s]
+2026-12-13 02:30:16,681 INFO streaming.PipeMapRed: R/W/S=22900000/22889685/0 in:487234=22900000/47 [rec/s] out:487014=22889685/47 [rec/s]
+2026-12-13 02:30:16,806 INFO streaming.PipeMapRed: R/W/S=23000000/22979775/0 in:489361=23000000/47 [rec/s] out:488931=22979775/47 [rec/s]
+2026-12-13 02:30:16,931 INFO streaming.PipeMapRed: R/W/S=23100000/23067135/0 in:491489=23100000/47 [rec/s] out:490790=23067135/47 [rec/s]
+2026-12-13 02:30:17,111 INFO streaming.PipeMapRed: R/W/S=23200000/23195445/0 in:493617=23200000/47 [rec/s] out:493520=23195445/47 [rec/s]
+2026-12-13 02:30:17,236 INFO streaming.PipeMapRed: R/W/S=23300000/23284211/0 in:495744=23300000/47 [rec/s] out:495408=23284217/47 [rec/s]
+2026-12-13 02:30:17,362 INFO streaming.PipeMapRed: R/W/S=23400000/23372895/0 in:497872=23400000/47 [rec/s] out:497295=23372895/47 [rec/s]
+2026-12-13 02:30:17,488 INFO streaming.PipeMapRed: R/W/S=23500000/23460255/0 in:500000=23500000/47 [rec/s] out:499154=23460255/47 [rec/s]
+2026-12-13 02:30:17,538 INFO mapred.LocalJobRunner: Records R/W=3994574/1 > map
+2026-12-13 02:30:17,666 INFO streaming.PipeMapRed: R/W/S=23600000/23589930/0 in:491666=23600000/48 [rec/s] out:491456=23589930/48 [rec/s]
+2026-12-13 02:30:17,798 INFO streaming.PipeMapRed: R/W/S=23700000/23678655/0 in:493750=23700000/48 [rec/s] out:493305=23678655/48 [rec/s]
+2026-12-13 02:30:17,933 INFO streaming.PipeMapRed: R/W/S=23800000/23766015/0 in:495833=23800000/48 [rec/s] out:495125=23766015/48 [rec/s]
+2026-12-13 02:30:17,983 INFO mapreduce.Job:  map 43% reduce 0%
+2026-12-13 02:30:18,124 INFO streaming.PipeMapRed: R/W/S=23900000/23894325/0 in:497916=23900000/48 [rec/s] out:497798=23894325/48 [rec/s]
+2026-12-13 02:30:18,231 INFO mapred.MapTask: Spilling map output
+2026-12-13 02:30:18,231 INFO mapred.MapTask: bufstart = 47435536; bufend = 67408411; bufvoid = 104857600
+2026-12-13 02:30:18,231 INFO mapred.MapTask: kvstart = 11858880(47435520); kvend = 22094984(88379936); length = 15978297/6553600
+2026-12-13 02:30:18,231 INFO mapred.MapTask: (EQUATOR) 77894165 kvi 19473536(77894144)
+2026-12-13 02:30:18,254 INFO streaming.PipeMapRed: R/W/S=24000000/23984415/0 in:500000=24000000/48 [rec/s] out:499675=23984415/48 [rec/s]
+2026-12-13 02:30:18,396 INFO streaming.PipeMapRed: R/W/S=24100000/24071775/0 in:502083=24100000/48 [rec/s] out:501495=24071775/48 [rec/s]
+2026-12-13 02:30:18,574 INFO streaming.PipeMapRed: R/W/S=24200000/24159135/0 in:504166=24200000/48 [rec/s] out:503315=24159135/48 [rec/s]
+2026-12-13 02:30:18,800 INFO streaming.PipeMapRed: R/W/S=24300000/24288812/0 in:495918=24300000/49 [rec/s] out:495690=24288819/49 [rec/s]
+2026-12-13 02:30:18,945 INFO streaming.PipeMapRed: R/W/S=24400000/24377535/0 in:497959=24400000/49 [rec/s] out:497500=24377535/49 [rec/s]
+2026-12-13 02:30:19,091 INFO streaming.PipeMapRed: R/W/S=24500000/24464895/0 in:500000=24500000/49 [rec/s] out:499283=24464895/49 [rec/s]
+2026-12-13 02:30:19,299 INFO streaming.PipeMapRed: R/W/S=24600000/24593205/0 in:502040=24600000/49 [rec/s] out:501902=24593205/49 [rec/s]
+2026-12-13 02:30:19,350 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\reducer.py]
+2026-12-13 02:30:19,357 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:19,357 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:19,357 INFO streaming.PipeMapRed: R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:19,357 INFO streaming.PipeMapRed: R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:19,359 INFO streaming.PipeMapRed: R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:19,454 INFO streaming.PipeMapRed: R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:19,532 INFO streaming.PipeMapRed: R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:19,597 INFO streaming.PipeMapRed: R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:19,661 INFO streaming.PipeMapRed: R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:19,722 INFO streaming.PipeMapRed: R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:19,771 INFO streaming.PipeMapRed: R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:19,832 INFO streaming.PipeMapRed: R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:19,894 INFO streaming.PipeMapRed: R/W/S=800000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:19,955 INFO streaming.PipeMapRed: R/W/S=900000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:20,019 INFO streaming.PipeMapRed: R/W/S=1000000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:20,070 INFO streaming.PipeMapRed: R/W/S=1100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:20,135 INFO streaming.PipeMapRed: R/W/S=1200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:20,197 INFO streaming.PipeMapRed: R/W/S=1300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:20,259 INFO streaming.PipeMapRed: R/W/S=1400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:20,322 INFO streaming.PipeMapRed: R/W/S=1500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:20,385 INFO streaming.PipeMapRed: R/W/S=1600000/0/0 in:1600000=1600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:20,439 INFO streaming.PipeMapRed: R/W/S=1700000/0/0 in:1700000=1700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:20,505 INFO streaming.PipeMapRed: R/W/S=1800000/0/0 in:1800000=1800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:20,571 INFO streaming.PipeMapRed: R/W/S=1900000/0/0 in:1900000=1900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:20,637 INFO streaming.PipeMapRed: R/W/S=2000000/0/0 in:2000000=2000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:20,703 INFO streaming.PipeMapRed: R/W/S=2100000/0/0 in:2100000=2100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:20,756 INFO streaming.PipeMapRed: R/W/S=2200000/0/0 in:2200000=2200000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:20,821 INFO streaming.PipeMapRed: R/W/S=2300000/0/0 in:2300000=2300000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:20,884 INFO streaming.PipeMapRed: R/W/S=2400000/0/0 in:2400000=2400000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:20,947 INFO streaming.PipeMapRed: R/W/S=2500000/0/0 in:2500000=2500000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:21,012 INFO streaming.PipeMapRed: R/W/S=2600000/0/0 in:2600000=2600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:21,061 INFO streaming.PipeMapRed: R/W/S=2700000/0/0 in:2700000=2700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:21,126 INFO streaming.PipeMapRed: R/W/S=2800000/0/0 in:2800000=2800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:21,191 INFO streaming.PipeMapRed: R/W/S=2900000/0/0 in:2900000=2900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:21,255 INFO streaming.PipeMapRed: R/W/S=3000000/0/0 in:3000000=3000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:21,318 INFO streaming.PipeMapRed: R/W/S=3100000/0/0 in:3100000=3100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:21,381 INFO streaming.PipeMapRed: R/W/S=3200000/0/0 in:1600000=3200000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:21,431 INFO streaming.PipeMapRed: R/W/S=3300000/0/0 in:1650000=3300000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:21,495 INFO streaming.PipeMapRed: R/W/S=3400000/0/0 in:1700000=3400000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:21,557 INFO streaming.PipeMapRed: R/W/S=3500000/0/0 in:1750000=3500000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:21,619 INFO streaming.PipeMapRed: R/W/S=3600000/0/0 in:1800000=3600000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:21,681 INFO streaming.PipeMapRed: R/W/S=3700000/0/0 in:1850000=3700000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:21,733 INFO streaming.PipeMapRed: R/W/S=3800000/0/0 in:1900000=3800000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:21,797 INFO streaming.PipeMapRed: R/W/S=3900000/0/0 in:1950000=3900000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:21,867 INFO streaming.PipeMapRed: Records R/W=3994575/1
+2026-12-13 02:30:21,870 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:30:21,871 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:30:21,872 INFO mapred.MapTask: Finished spill 5
+2026-12-13 02:30:21,872 INFO mapred.MapTask: (RESET) equator 77894165 kv 19473536(77894144) kvi 16852108(67408432)
+2026-12-13 02:30:21,872 INFO streaming.PipeMapRed: Records R/W=24641443/24622807
+2026-12-13 02:30:21,957 INFO streaming.PipeMapRed: R/W/S=24700000/24683249/0 in:475000=24700000/52 [rec/s] out:474678=24683268/52 [rec/s]
+2026-12-13 02:30:22,093 INFO streaming.PipeMapRed: R/W/S=24800000/24770655/0 in:476923=24800000/52 [rec/s] out:476358=24770655/52 [rec/s]
+2026-12-13 02:30:22,230 INFO streaming.PipeMapRed: R/W/S=24900000/24858015/0 in:478846=24900000/52 [rec/s] out:478038=24858015/52 [rec/s]
+2026-12-13 02:30:22,416 INFO streaming.PipeMapRed: R/W/S=25000000/24987690/0 in:480769=25000000/52 [rec/s] out:480532=24987690/52 [rec/s]
+2026-12-13 02:30:22,546 INFO streaming.PipeMapRed: R/W/S=25100000/25076415/0 in:482692=25100000/52 [rec/s] out:482238=25076415/52 [rec/s]
+2026-12-13 02:30:22,675 INFO streaming.PipeMapRed: R/W/S=25200000/25163775/0 in:475471=25200000/53 [rec/s] out:474788=25163775/53 [rec/s]
+2026-12-13 02:30:22,858 INFO streaming.PipeMapRed: R/W/S=25300000/25292085/0 in:477358=25300000/53 [rec/s] out:477209=25292085/53 [rec/s]
+2026-12-13 02:30:22,992 INFO streaming.PipeMapRed: R/W/S=25400000/25382175/0 in:479245=25400000/53 [rec/s] out:478908=25382175/53 [rec/s]
+2026-12-13 02:30:23,126 INFO streaming.PipeMapRed: R/W/S=25500000/25469535/0 in:481132=25500000/53 [rec/s] out:480557=25469535/53 [rec/s]
+2026-12-13 02:30:23,263 INFO streaming.PipeMapRed: R/W/S=25600000/25556895/0 in:483018=25600000/53 [rec/s] out:482205=25556895/53 [rec/s]
+2026-12-13 02:30:23,458 INFO streaming.PipeMapRed: R/W/S=25700000/25686570/0 in:484905=25700000/53 [rec/s] out:484652=25686570/53 [rec/s]
+2026-12-13 02:30:23,547 INFO mapred.LocalJobRunner: Records R/W=24641443/24622807 > map
+2026-12-13 02:30:23,598 INFO streaming.PipeMapRed: R/W/S=25800000/25775295/0 in:477777=25800000/54 [rec/s] out:477320=25775295/54 [rec/s]
+2026-12-13 02:30:23,736 INFO streaming.PipeMapRed: R/W/S=25900000/25862655/0 in:479629=25900000/54 [rec/s] out:478938=25862655/54 [rec/s]
+2026-12-13 02:30:23,929 INFO streaming.PipeMapRed: R/W/S=26000000/25991984/0 in:481481=26000000/54 [rec/s] out:481333=25992002/54 [rec/s]
+2026-12-13 02:30:24,023 INFO mapreduce.Job:  map 47% reduce 0%
+2026-12-13 02:30:24,070 INFO streaming.PipeMapRed: R/W/S=26100000/26081055/0 in:483333=26100000/54 [rec/s] out:482982=26081055/54 [rec/s]
+2026-12-13 02:30:24,210 INFO streaming.PipeMapRed: R/W/S=26200000/26168415/0 in:485185=26200000/54 [rec/s] out:484600=26168415/54 [rec/s]
+2026-12-13 02:30:24,348 INFO streaming.PipeMapRed: R/W/S=26300000/26255775/0 in:487037=26300000/54 [rec/s] out:486218=26255775/54 [rec/s]
+2026-12-13 02:30:24,541 INFO streaming.PipeMapRed: R/W/S=26400000/26385450/0 in:488888=26400000/54 [rec/s] out:488619=26385450/54 [rec/s]
+2026-12-13 02:30:24,669 INFO streaming.PipeMapRed: R/W/S=26500000/26474175/0 in:481818=26500000/55 [rec/s] out:481348=26474175/55 [rec/s]
+2026-12-13 02:30:24,797 INFO streaming.PipeMapRed: R/W/S=26600000/26561535/0 in:483636=26600000/55 [rec/s] out:482937=26561535/55 [rec/s]
+2026-12-13 02:30:24,979 INFO streaming.PipeMapRed: R/W/S=26700000/26691210/0 in:485454=26700000/55 [rec/s] out:485294=26691210/55 [rec/s]
+2026-12-13 02:30:25,112 INFO streaming.PipeMapRed: R/W/S=26800000/26779935/0 in:487272=26800000/55 [rec/s] out:486907=26779935/55 [rec/s]
+2026-12-13 02:30:25,240 INFO streaming.PipeMapRed: R/W/S=26900000/26867295/0 in:489090=26900000/55 [rec/s] out:488496=26867295/55 [rec/s]
+2026-12-13 02:30:25,369 INFO streaming.PipeMapRed: R/W/S=27000000/26954655/0 in:490909=27000000/55 [rec/s] out:490084=26954655/55 [rec/s]
+2026-12-13 02:30:25,550 INFO streaming.PipeMapRed: R/W/S=27100000/27085695/0 in:492727=27100000/55 [rec/s] out:492467=27085695/55 [rec/s]
+2026-12-13 02:30:25,686 INFO streaming.PipeMapRed: R/W/S=27200000/27173055/0 in:485714=27200000/56 [rec/s] out:485233=27173055/56 [rec/s]
+2026-12-13 02:30:25,823 INFO streaming.PipeMapRed: R/W/S=27300000/27260415/0 in:487500=27300000/56 [rec/s] out:486793=27260415/56 [rec/s]
+2026-12-13 02:30:26,020 INFO streaming.PipeMapRed: R/W/S=27400000/27390090/0 in:489285=27400000/56 [rec/s] out:489108=27390090/56 [rec/s]
+2026-12-13 02:30:26,160 INFO streaming.PipeMapRed: R/W/S=27500000/27478815/0 in:491071=27500000/56 [rec/s] out:490693=27478815/56 [rec/s]
+2026-12-13 02:30:26,298 INFO streaming.PipeMapRed: R/W/S=27600000/27566175/0 in:492857=27600000/56 [rec/s] out:492253=27566175/56 [rec/s]
+2026-12-13 02:30:26,489 INFO streaming.PipeMapRed: R/W/S=27700000/27694485/0 in:494642=27700000/56 [rec/s] out:494544=27694485/56 [rec/s]
+2026-12-13 02:30:26,628 INFO streaming.PipeMapRed: R/W/S=27800000/27784575/0 in:487719=27800000/57 [rec/s] out:487448=27784575/57 [rec/s]
+2026-12-13 02:30:26,768 INFO streaming.PipeMapRed: R/W/S=27900000/27871935/0 in:489473=27900000/57 [rec/s] out:488981=27871935/57 [rec/s]
+2026-12-13 02:30:26,904 INFO streaming.PipeMapRed: R/W/S=28000000/27959295/0 in:491228=28000000/57 [rec/s] out:490513=27959295/57 [rec/s]
+2026-12-13 02:30:26,908 INFO mapred.MapTask: Spilling map output
+2026-12-13 02:30:26,908 INFO mapred.MapTask: bufstart = 77894165; bufend = 97867040; bufvoid = 104857600
+2026-12-13 02:30:26,908 INFO mapred.MapTask: kvstart = 19473536(77894144); kvend = 3495240(13980960); length = 15978297/6553600
+2026-12-13 02:30:26,908 INFO mapred.MapTask: (EQUATOR) 3495192 kvi 873792(3495168)
+2026-12-13 02:30:27,120 INFO streaming.PipeMapRed: R/W/S=28100000/28090335/0 in:492982=28100000/57 [rec/s] out:492812=28090335/57 [rec/s]
+2026-12-13 02:30:27,268 INFO streaming.PipeMapRed: R/W/S=28200000/28177695/0 in:494736=28200000/57 [rec/s] out:494345=28177695/57 [rec/s]
+2026-12-13 02:30:27,445 INFO streaming.PipeMapRed: R/W/S=28300000/28265055/0 in:496491=28300000/57 [rec/s] out:495878=28265055/57 [rec/s]
+2026-12-13 02:30:27,635 INFO streaming.PipeMapRed: R/W/S=28400000/28394730/0 in:489655=28400000/58 [rec/s] out:489564=28394730/58 [rec/s]
+2026-12-13 02:30:27,797 INFO streaming.PipeMapRed: R/W/S=28500000/28483455/0 in:491379=28500000/58 [rec/s] out:491094=28483455/58 [rec/s]
+2026-12-13 02:30:27,992 INFO streaming.PipeMapRed: R/W/S=28600000/28572180/0 in:493103=28600000/58 [rec/s] out:492623=28572180/58 [rec/s]
+2026-12-13 02:30:28,027 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\reducer.py]
+2026-12-13 02:30:28,036 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,036 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,036 INFO streaming.PipeMapRed: R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,036 INFO streaming.PipeMapRed: R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,039 INFO streaming.PipeMapRed: R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,128 INFO streaming.PipeMapRed: R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,192 INFO streaming.PipeMapRed: R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,256 INFO streaming.PipeMapRed: R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,316 INFO streaming.PipeMapRed: R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,377 INFO streaming.PipeMapRed: R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,425 INFO streaming.PipeMapRed: R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,486 INFO streaming.PipeMapRed: R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,546 INFO streaming.PipeMapRed: R/W/S=800000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,607 INFO streaming.PipeMapRed: R/W/S=900000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,677 INFO streaming.PipeMapRed: R/W/S=1000000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,727 INFO streaming.PipeMapRed: R/W/S=1100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,790 INFO streaming.PipeMapRed: R/W/S=1200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,850 INFO streaming.PipeMapRed: R/W/S=1300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,909 INFO streaming.PipeMapRed: R/W/S=1400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:28,969 INFO streaming.PipeMapRed: R/W/S=1500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:29,031 INFO streaming.PipeMapRed: R/W/S=1600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:29,083 INFO streaming.PipeMapRed: R/W/S=1700000/0/0 in:1700000=1700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:29,146 INFO streaming.PipeMapRed: R/W/S=1800000/0/0 in:1800000=1800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:29,211 INFO streaming.PipeMapRed: R/W/S=1900000/0/0 in:1900000=1900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:29,275 INFO streaming.PipeMapRed: R/W/S=2000000/0/0 in:2000000=2000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:29,341 INFO streaming.PipeMapRed: R/W/S=2100000/0/0 in:2100000=2100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:29,391 INFO streaming.PipeMapRed: R/W/S=2200000/0/0 in:2200000=2200000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:29,456 INFO streaming.PipeMapRed: R/W/S=2300000/0/0 in:2300000=2300000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:29,519 INFO streaming.PipeMapRed: R/W/S=2400000/0/0 in:2400000=2400000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:29,559 INFO mapred.LocalJobRunner: Records R/W=24641443/24622807 > map
+2026-12-13 02:30:29,585 INFO streaming.PipeMapRed: R/W/S=2500000/0/0 in:2500000=2500000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:29,649 INFO streaming.PipeMapRed: R/W/S=2600000/0/0 in:2600000=2600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:29,699 INFO streaming.PipeMapRed: R/W/S=2700000/0/0 in:2700000=2700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:29,763 INFO streaming.PipeMapRed: R/W/S=2800000/0/0 in:2800000=2800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:29,827 INFO streaming.PipeMapRed: R/W/S=2900000/0/0 in:2900000=2900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:29,889 INFO streaming.PipeMapRed: R/W/S=3000000/0/0 in:3000000=3000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:29,951 INFO streaming.PipeMapRed: R/W/S=3100000/0/0 in:3100000=3100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:30,015 INFO streaming.PipeMapRed: R/W/S=3200000/0/0 in:3200000=3200000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:30,064 INFO streaming.PipeMapRed: R/W/S=3300000/0/0 in:1650000=3300000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:30,096 INFO mapreduce.Job:  map 53% reduce 0%
+2026-12-13 02:30:30,129 INFO streaming.PipeMapRed: R/W/S=3400000/0/0 in:1700000=3400000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:30,190 INFO streaming.PipeMapRed: R/W/S=3500000/0/0 in:1750000=3500000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:30,252 INFO streaming.PipeMapRed: R/W/S=3600000/0/0 in:1800000=3600000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:30,313 INFO streaming.PipeMapRed: R/W/S=3700000/0/0 in:1850000=3700000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:30,364 INFO streaming.PipeMapRed: R/W/S=3800000/0/0 in:1900000=3800000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:30,425 INFO streaming.PipeMapRed: R/W/S=3900000/0/0 in:1950000=3900000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:30,495 INFO streaming.PipeMapRed: Records R/W=3994575/1
+2026-12-13 02:30:30,498 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:30:30,499 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:30:30,499 INFO mapred.MapTask: Finished spill 6
+2026-12-13 02:30:30,499 INFO mapred.MapTask: (RESET) equator 3495192 kv 873792(3495168) kvi 24466764(97867056)
+2026-12-13 02:30:30,556 INFO streaming.PipeMapRed: R/W/S=28700000/28659540/0 in:478333=28700000/60 [rec/s] out:477659=28659540/60 [rec/s]
+2026-12-13 02:30:30,731 INFO streaming.PipeMapRed: R/W/S=28800000/28789215/0 in:472131=28800000/61 [rec/s] out:471954=28789215/61 [rec/s]
+2026-12-13 02:30:30,854 INFO streaming.PipeMapRed: R/W/S=28900000/28877940/0 in:473770=28900000/61 [rec/s] out:473408=28877940/61 [rec/s]
+2026-12-13 02:30:30,984 INFO streaming.PipeMapRed: R/W/S=29000000/28965300/0 in:475409=29000000/61 [rec/s] out:474840=28965300/61 [rec/s]
+2026-12-13 02:30:31,175 INFO streaming.PipeMapRed: R/W/S=29100000/29093610/0 in:477049=29100000/61 [rec/s] out:476944=29093610/61 [rec/s]
+2026-12-13 02:30:31,325 INFO streaming.PipeMapRed: R/W/S=29200000/29183700/0 in:478688=29200000/61 [rec/s] out:478421=29183700/61 [rec/s]
+2026-12-13 02:30:31,486 INFO streaming.PipeMapRed: R/W/S=29300000/29271060/0 in:480327=29300000/61 [rec/s] out:479853=29271060/61 [rec/s]
+2026-12-13 02:30:31,637 INFO streaming.PipeMapRed: R/W/S=29400000/29358420/0 in:474193=29400000/62 [rec/s] out:473522=29358420/62 [rec/s]
+2026-12-13 02:30:31,866 INFO streaming.PipeMapRed: R/W/S=29500000/29488095/0 in:475806=29500000/62 [rec/s] out:475614=29488095/62 [rec/s]
+2026-12-13 02:30:31,881 INFO streaming.PipeMapRed: Records R/W=29534779/29489461
+2026-12-13 02:30:32,017 INFO streaming.PipeMapRed: R/W/S=29600000/29576820/0 in:477419=29600000/62 [rec/s] out:477045=29576820/62 [rec/s]
+2026-12-13 02:30:32,219 INFO streaming.PipeMapRed: R/W/S=29700000/29664180/0 in:479032=29700000/62 [rec/s] out:478454=29664180/62 [rec/s]
+2026-12-13 02:30:32,404 INFO streaming.PipeMapRed: R/W/S=29800000/29792490/0 in:480645=29800000/62 [rec/s] out:480524=29792490/62 [rec/s]
+2026-12-13 02:30:32,580 INFO streaming.PipeMapRed: R/W/S=29900000/29882580/0 in:482258=29900000/62 [rec/s] out:481977=29882580/62 [rec/s]
+2026-12-13 02:30:32,739 INFO streaming.PipeMapRed: R/W/S=30000000/29969940/0 in:476190=30000000/63 [rec/s] out:475713=29969940/63 [rec/s]
+2026-12-13 02:30:32,866 INFO streaming.PipeMapRed: R/W/S=30100000/30057300/0 in:477777=30100000/63 [rec/s] out:477100=30057300/63 [rec/s]
+2026-12-13 02:30:33,116 INFO streaming.PipeMapRed: R/W/S=30200000/30188340/0 in:479365=30200000/63 [rec/s] out:479180=30188340/63 [rec/s]
+2026-12-13 02:30:33,254 INFO streaming.PipeMapRed: R/W/S=30300000/30275700/0 in:480952=30300000/63 [rec/s] out:480566=30275700/63 [rec/s]
+2026-12-13 02:30:33,385 INFO streaming.PipeMapRed: R/W/S=30400000/30363060/0 in:482539=30400000/63 [rec/s] out:481953=30363060/63 [rec/s]
+2026-12-13 02:30:33,655 INFO streaming.PipeMapRed: R/W/S=30500000/30491370/0 in:476562=30500000/64 [rec/s] out:476427=30491370/64 [rec/s]
+2026-12-13 02:30:33,788 INFO streaming.PipeMapRed: R/W/S=30600000/30581460/0 in:478125=30600000/64 [rec/s] out:477835=30581460/64 [rec/s]
+2026-12-13 02:30:33,920 INFO streaming.PipeMapRed: R/W/S=30700000/30668820/0 in:479687=30700000/64 [rec/s] out:479200=30668820/64 [rec/s]
+2026-12-13 02:30:34,053 INFO streaming.PipeMapRed: R/W/S=30800000/30756180/0 in:481250=30800000/64 [rec/s] out:480565=30756180/64 [rec/s]
+2026-12-13 02:30:34,293 INFO streaming.PipeMapRed: R/W/S=30900000/30885855/0 in:482812=30900000/64 [rec/s] out:482591=30885855/64 [rec/s]
+2026-12-13 02:30:34,490 INFO streaming.PipeMapRed: R/W/S=31000000/30974580/0 in:484375=31000000/64 [rec/s] out:483977=30974580/64 [rec/s]
+2026-12-13 02:30:34,631 INFO streaming.PipeMapRed: R/W/S=31100000/31061940/0 in:478461=31100000/65 [rec/s] out:477876=31061940/65 [rec/s]
+2026-12-13 02:30:34,867 INFO streaming.PipeMapRed: R/W/S=31200000/31191413/0 in:480000=31200000/65 [rec/s] out:479868=31191427/65 [rec/s]
+2026-12-13 02:30:35,031 INFO streaming.PipeMapRed: R/W/S=31300000/31278975/0 in:481538=31300000/65 [rec/s] out:481215=31278975/65 [rec/s]
+2026-12-13 02:30:35,205 INFO streaming.PipeMapRed: R/W/S=31400000/31367700/0 in:483076=31400000/65 [rec/s] out:482580=31367700/65 [rec/s]
+2026-12-13 02:30:35,344 INFO streaming.PipeMapRed: R/W/S=31500000/31455060/0 in:484615=31500000/65 [rec/s] out:483924=31455060/65 [rec/s]
+2026-12-13 02:30:35,569 INFO mapred.LocalJobRunner: Records R/W=29534779/29489461 > map
+2026-12-13 02:30:35,604 INFO streaming.PipeMapRed: R/W/S=31600000/31584735/0 in:478787=31600000/66 [rec/s] out:478556=31584735/66 [rec/s]
+2026-12-13 02:30:35,746 INFO streaming.PipeMapRed: R/W/S=31700000/31673460/0 in:480303=31700000/66 [rec/s] out:479900=31673460/66 [rec/s]
+2026-12-13 02:30:35,901 INFO streaming.PipeMapRed: R/W/S=31800000/31760820/0 in:481818=31800000/66 [rec/s] out:481224=31760820/66 [rec/s]
+2026-12-13 02:30:36,107 INFO streaming.PipeMapRed: R/W/S=31900000/31890495/0 in:483333=31900000/66 [rec/s] out:483189=31890495/66 [rec/s]
+2026-12-13 02:30:36,171 INFO mapreduce.Job:  map 58% reduce 0%
+2026-12-13 02:30:36,207 INFO mapred.MapTask: Spilling map output
+2026-12-13 02:30:36,207 INFO mapred.MapTask: bufstart = 3495192; bufend = 23468067; bufvoid = 104857600
+2026-12-13 02:30:36,207 INFO mapred.MapTask: kvstart = 873792(3495168); kvend = 11109896(44439584); length = 15978297/6553600
+2026-12-13 02:30:36,207 INFO mapred.MapTask: (EQUATOR) 33953817 kvi 8488448(33953792)
+2026-12-13 02:30:36,240 INFO streaming.PipeMapRed: R/W/S=32000000/31979220/0 in:484848=32000000/66 [rec/s] out:484533=31979220/66 [rec/s]
+2026-12-13 02:30:36,382 INFO streaming.PipeMapRed: R/W/S=32100000/32066580/0 in:486363=32100000/66 [rec/s] out:485857=32066580/66 [rec/s]
+2026-12-13 02:30:36,582 INFO streaming.PipeMapRed: R/W/S=32200000/32194890/0 in:480597=32200000/67 [rec/s] out:480520=32194890/67 [rec/s]
+2026-12-13 02:30:36,730 INFO streaming.PipeMapRed: R/W/S=32300000/32284980/0 in:482089=32300000/67 [rec/s] out:481865=32284980/67 [rec/s]
+2026-12-13 02:30:36,856 INFO streaming.PipeMapRed: R/W/S=32400000/32372340/0 in:483582=32400000/67 [rec/s] out:483169=32372340/67 [rec/s]
+2026-12-13 02:30:36,986 INFO streaming.PipeMapRed: R/W/S=32500000/32459700/0 in:485074=32500000/67 [rec/s] out:484473=32459700/67 [rec/s]
+2026-12-13 02:30:37,164 INFO streaming.PipeMapRed: R/W/S=32600000/32589502/0 in:486567=32600000/67 [rec/s] out:486410=32589506/67 [rec/s]
+2026-12-13 02:30:37,241 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\reducer.py]
+2026-12-13 02:30:37,247 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,247 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,248 INFO streaming.PipeMapRed: R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,248 INFO streaming.PipeMapRed: R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,250 INFO streaming.PipeMapRed: R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,336 INFO streaming.PipeMapRed: R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,400 INFO streaming.PipeMapRed: R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,462 INFO streaming.PipeMapRed: R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,524 INFO streaming.PipeMapRed: R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,585 INFO streaming.PipeMapRed: R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,634 INFO streaming.PipeMapRed: R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,695 INFO streaming.PipeMapRed: R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,757 INFO streaming.PipeMapRed: R/W/S=800000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,819 INFO streaming.PipeMapRed: R/W/S=900000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,880 INFO streaming.PipeMapRed: R/W/S=1000000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,932 INFO streaming.PipeMapRed: R/W/S=1100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:37,996 INFO streaming.PipeMapRed: R/W/S=1200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:38,059 INFO streaming.PipeMapRed: R/W/S=1300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:38,121 INFO streaming.PipeMapRed: R/W/S=1400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:38,184 INFO streaming.PipeMapRed: R/W/S=1500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:38,247 INFO streaming.PipeMapRed: R/W/S=1600000/0/0 in:1600000=1600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:38,300 INFO streaming.PipeMapRed: R/W/S=1700000/0/0 in:1700000=1700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:38,366 INFO streaming.PipeMapRed: R/W/S=1800000/0/0 in:1800000=1800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:38,433 INFO streaming.PipeMapRed: R/W/S=1900000/0/0 in:1900000=1900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:38,499 INFO streaming.PipeMapRed: R/W/S=2000000/0/0 in:2000000=2000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:38,565 INFO streaming.PipeMapRed: R/W/S=2100000/0/0 in:2100000=2100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:38,617 INFO streaming.PipeMapRed: R/W/S=2200000/0/0 in:2200000=2200000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:38,682 INFO streaming.PipeMapRed: R/W/S=2300000/0/0 in:2300000=2300000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:38,745 INFO streaming.PipeMapRed: R/W/S=2400000/0/0 in:2400000=2400000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:38,809 INFO streaming.PipeMapRed: R/W/S=2500000/0/0 in:2500000=2500000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:38,874 INFO streaming.PipeMapRed: R/W/S=2600000/0/0 in:2600000=2600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:38,925 INFO streaming.PipeMapRed: R/W/S=2700000/0/0 in:2700000=2700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:38,990 INFO streaming.PipeMapRed: R/W/S=2800000/0/0 in:2800000=2800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:39,054 INFO streaming.PipeMapRed: R/W/S=2900000/0/0 in:2900000=2900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:39,118 INFO streaming.PipeMapRed: R/W/S=3000000/0/0 in:3000000=3000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:39,181 INFO streaming.PipeMapRed: R/W/S=3100000/0/0 in:3100000=3100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:39,243 INFO streaming.PipeMapRed: R/W/S=3200000/0/0 in:3200000=3200000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:39,293 INFO streaming.PipeMapRed: R/W/S=3300000/0/0 in:1650000=3300000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:39,357 INFO streaming.PipeMapRed: R/W/S=3400000/0/0 in:1700000=3400000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:39,419 INFO streaming.PipeMapRed: R/W/S=3500000/0/0 in:1750000=3500000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:39,481 INFO streaming.PipeMapRed: R/W/S=3600000/0/0 in:1800000=3600000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:39,543 INFO streaming.PipeMapRed: R/W/S=3700000/0/0 in:1850000=3700000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:39,596 INFO streaming.PipeMapRed: R/W/S=3800000/0/0 in:1900000=3800000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:39,661 INFO streaming.PipeMapRed: R/W/S=3900000/0/0 in:1950000=3900000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:39,732 INFO streaming.PipeMapRed: Records R/W=3994575/1
+2026-12-13 02:30:39,734 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:30:39,735 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:30:39,735 INFO mapred.MapTask: Finished spill 7
+2026-12-13 02:30:39,735 INFO mapred.MapTask: (RESET) equator 33953817 kv 8488448(33953792) kvi 5867024(23468096)
+2026-12-13 02:30:39,829 INFO streaming.PipeMapRed: R/W/S=32700000/32678100/0 in:467142=32700000/70 [rec/s] out:466830=32678100/70 [rec/s]
+2026-12-13 02:30:39,961 INFO streaming.PipeMapRed: R/W/S=32800000/32765460/0 in:468571=32800000/70 [rec/s] out:468078=32765460/70 [rec/s]
+2026-12-13 02:30:40,147 INFO streaming.PipeMapRed: R/W/S=32900000/32893770/0 in:470000=32900000/70 [rec/s] out:469911=32893770/70 [rec/s]
+2026-12-13 02:30:40,279 INFO streaming.PipeMapRed: R/W/S=33000000/32983860/0 in:471428=33000000/70 [rec/s] out:471198=32983860/70 [rec/s]
+2026-12-13 02:30:40,411 INFO streaming.PipeMapRed: R/W/S=33100000/33071220/0 in:472857=33100000/70 [rec/s] out:472446=33071220/70 [rec/s]
+2026-12-13 02:30:40,541 INFO streaming.PipeMapRed: R/W/S=33200000/33158580/0 in:474285=33200000/70 [rec/s] out:473694=33158580/70 [rec/s]
+2026-12-13 02:30:40,724 INFO streaming.PipeMapRed: R/W/S=33300000/33288255/0 in:469014=33300000/71 [rec/s] out:468848=33288255/71 [rec/s]
+2026-12-13 02:30:40,855 INFO streaming.PipeMapRed: R/W/S=33400000/33376980/0 in:470422=33400000/71 [rec/s] out:470098=33376980/71 [rec/s]
+2026-12-13 02:30:40,981 INFO streaming.PipeMapRed: R/W/S=33500000/33464340/0 in:471830=33500000/71 [rec/s] out:471328=33464340/71 [rec/s]
+2026-12-13 02:30:41,166 INFO streaming.PipeMapRed: R/W/S=33600000/33594015/0 in:473239=33600000/71 [rec/s] out:473155=33594015/71 [rec/s]
+2026-12-13 02:30:41,297 INFO streaming.PipeMapRed: R/W/S=33700000/33682740/0 in:474647=33700000/71 [rec/s] out:474404=33682740/71 [rec/s]
+2026-12-13 02:30:41,428 INFO streaming.PipeMapRed: R/W/S=33800000/33770100/0 in:476056=33800000/71 [rec/s] out:475635=33770100/71 [rec/s]
+2026-12-13 02:30:41,558 INFO streaming.PipeMapRed: R/W/S=33900000/33857460/0 in:477464=33900000/71 [rec/s] out:476865=33857460/71 [rec/s]
+2026-12-13 02:30:41,579 INFO mapred.LocalJobRunner: Records R/W=3994575/1 > map
+2026-12-13 02:30:41,739 INFO streaming.PipeMapRed: R/W/S=34000000/33988500/0 in:472222=34000000/72 [rec/s] out:472062=33988500/72 [rec/s]
+2026-12-13 02:30:41,870 INFO streaming.PipeMapRed: R/W/S=34100000/34075860/0 in:473611=34100000/72 [rec/s] out:473275=34075860/72 [rec/s]
+2026-12-13 02:30:41,882 INFO streaming.PipeMapRed: Records R/W=34122281/34079956
+2026-12-13 02:30:41,999 INFO streaming.PipeMapRed: R/W/S=34200000/34164585/0 in:475000=34200000/72 [rec/s] out:474508=34164585/72 [rec/s]
+2026-12-13 02:30:42,174 INFO streaming.PipeMapRed: R/W/S=34300000/34292895/0 in:476388=34300000/72 [rec/s] out:476290=34292895/72 [rec/s]
+2026-12-13 02:30:42,233 INFO mapreduce.Job:  map 62% reduce 0%
+2026-12-13 02:30:42,302 INFO streaming.PipeMapRed: R/W/S=34400000/34382985/0 in:477777=34400000/72 [rec/s] out:477541=34382985/72 [rec/s]
+2026-12-13 02:30:42,427 INFO streaming.PipeMapRed: R/W/S=34500000/34470345/0 in:479166=34500000/72 [rec/s] out:478754=34470345/72 [rec/s]
+2026-12-13 02:30:42,552 INFO streaming.PipeMapRed: R/W/S=34600000/34557705/0 in:480555=34600000/72 [rec/s] out:479968=34557705/72 [rec/s]
+2026-12-13 02:30:42,728 INFO streaming.PipeMapRed: R/W/S=34700000/34687380/0 in:475342=34700000/73 [rec/s] out:475169=34687380/73 [rec/s]
+2026-12-13 02:30:42,854 INFO streaming.PipeMapRed: R/W/S=34800000/34776105/0 in:476712=34800000/73 [rec/s] out:476385=34776105/73 [rec/s]
+2026-12-13 02:30:42,979 INFO streaming.PipeMapRed: R/W/S=34900000/34863465/0 in:478082=34900000/73 [rec/s] out:477581=34863465/73 [rec/s]
+2026-12-13 02:30:43,161 INFO streaming.PipeMapRed: R/W/S=35000000/34991775/0 in:479452=35000000/73 [rec/s] out:479339=34991775/73 [rec/s]
+2026-12-13 02:30:43,290 INFO streaming.PipeMapRed: R/W/S=35100000/35081716/0 in:480821=35100000/73 [rec/s] out:480571=35081729/73 [rec/s]
+2026-12-13 02:30:43,417 INFO streaming.PipeMapRed: R/W/S=35200000/35169225/0 in:482191=35200000/73 [rec/s] out:481770=35169225/73 [rec/s]
+2026-12-13 02:30:43,545 INFO streaming.PipeMapRed: R/W/S=35300000/35256585/0 in:483561=35300000/73 [rec/s] out:482966=35256585/73 [rec/s]
+2026-12-13 02:30:43,727 INFO streaming.PipeMapRed: R/W/S=35400000/35386260/0 in:478378=35400000/74 [rec/s] out:478192=35386260/74 [rec/s]
+2026-12-13 02:30:43,855 INFO streaming.PipeMapRed: R/W/S=35500000/35474985/0 in:479729=35500000/74 [rec/s] out:479391=35474985/74 [rec/s]
+2026-12-13 02:30:43,984 INFO streaming.PipeMapRed: R/W/S=35600000/35562345/0 in:481081=35600000/74 [rec/s] out:480572=35562345/74 [rec/s]
+2026-12-13 02:30:44,167 INFO streaming.PipeMapRed: R/W/S=35700000/35690655/0 in:482432=35700000/74 [rec/s] out:482306=35690655/74 [rec/s]
+2026-12-13 02:30:44,297 INFO streaming.PipeMapRed: R/W/S=35800000/35780745/0 in:483783=35800000/74 [rec/s] out:483523=35780745/74 [rec/s]
+2026-12-13 02:30:44,425 INFO streaming.PipeMapRed: R/W/S=35900000/35868105/0 in:485135=35900000/74 [rec/s] out:484704=35868105/74 [rec/s]
+2026-12-13 02:30:44,539 INFO mapred.MapTask: Spilling map output
+2026-12-13 02:30:44,539 INFO mapred.MapTask: bufstart = 33953817; bufend = 53926692; bufvoid = 104857600
+2026-12-13 02:30:44,539 INFO mapred.MapTask: kvstart = 8488448(33953792); kvend = 18724552(74898208); length = 15978297/6553600
+2026-12-13 02:30:44,539 INFO mapred.MapTask: (EQUATOR) 64412442 kvi 16103104(64412416)
+2026-12-13 02:30:44,552 INFO streaming.PipeMapRed: R/W/S=36000000/35955465/0 in:486486=36000000/74 [rec/s] out:485884=35955465/74 [rec/s]
+2026-12-13 02:30:44,738 INFO streaming.PipeMapRed: R/W/S=36100000/36085140/0 in:481333=36100000/75 [rec/s] out:481135=36085140/75 [rec/s]
+2026-12-13 02:30:44,877 INFO streaming.PipeMapRed: R/W/S=36200000/36173865/0 in:482666=36200000/75 [rec/s] out:482318=36173865/75 [rec/s]
+2026-12-13 02:30:44,916 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:30:44,917 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:30:44,917 INFO mapred.LocalJobRunner: Records R/W=3994575/1 > map
+2026-12-13 02:30:44,917 INFO mapred.MapTask: Starting flush of map output
+2026-12-13 02:30:45,366 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\reducer.py]
+2026-12-13 02:30:45,372 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:45,372 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:45,372 INFO streaming.PipeMapRed: R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:45,373 INFO streaming.PipeMapRed: R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:45,375 INFO streaming.PipeMapRed: R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:45,469 INFO streaming.PipeMapRed: R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:45,537 INFO streaming.PipeMapRed: R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:45,602 INFO streaming.PipeMapRed: R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:45,666 INFO streaming.PipeMapRed: R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:45,731 INFO streaming.PipeMapRed: R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:45,782 INFO streaming.PipeMapRed: R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:45,847 INFO streaming.PipeMapRed: R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:45,912 INFO streaming.PipeMapRed: R/W/S=800000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:45,976 INFO streaming.PipeMapRed: R/W/S=900000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:46,042 INFO streaming.PipeMapRed: R/W/S=1000000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:46,095 INFO streaming.PipeMapRed: R/W/S=1100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:46,163 INFO streaming.PipeMapRed: R/W/S=1200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:46,228 INFO streaming.PipeMapRed: R/W/S=1300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:46,294 INFO streaming.PipeMapRed: R/W/S=1400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:46,358 INFO streaming.PipeMapRed: R/W/S=1500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:46,424 INFO streaming.PipeMapRed: R/W/S=1600000/0/0 in:1600000=1600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:46,478 INFO streaming.PipeMapRed: R/W/S=1700000/0/0 in:1700000=1700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:46,547 INFO streaming.PipeMapRed: R/W/S=1800000/0/0 in:1800000=1800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:46,616 INFO streaming.PipeMapRed: R/W/S=1900000/0/0 in:1900000=1900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:46,685 INFO streaming.PipeMapRed: R/W/S=2000000/0/0 in:2000000=2000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:46,753 INFO streaming.PipeMapRed: R/W/S=2100000/0/0 in:2100000=2100000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:46,808 INFO streaming.PipeMapRed: R/W/S=2200000/0/0 in:2200000=2200000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:46,876 INFO streaming.PipeMapRed: R/W/S=2300000/0/0 in:2300000=2300000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:46,943 INFO streaming.PipeMapRed: R/W/S=2400000/0/0 in:2400000=2400000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:47,010 INFO streaming.PipeMapRed: R/W/S=2500000/0/0 in:2500000=2500000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:47,078 INFO streaming.PipeMapRed: R/W/S=2600000/0/0 in:2600000=2600000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:47,131 INFO streaming.PipeMapRed: R/W/S=2700000/0/0 in:2700000=2700000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:47,199 INFO streaming.PipeMapRed: R/W/S=2800000/0/0 in:2800000=2800000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:47,267 INFO streaming.PipeMapRed: R/W/S=2900000/0/0 in:2900000=2900000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:47,336 INFO streaming.PipeMapRed: R/W/S=3000000/0/0 in:3000000=3000000/1 [rec/s] out:0=0/1 [rec/s]
+2026-12-13 02:30:47,404 INFO streaming.PipeMapRed: R/W/S=3100000/0/0 in:1550000=3100000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:47,472 INFO streaming.PipeMapRed: R/W/S=3200000/0/0 in:1600000=3200000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:47,526 INFO streaming.PipeMapRed: R/W/S=3300000/0/0 in:1650000=3300000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:47,590 INFO mapred.LocalJobRunner: Records R/W=34122281/34079956 > sort
+2026-12-13 02:30:47,595 INFO streaming.PipeMapRed: R/W/S=3400000/0/0 in:1700000=3400000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:47,660 INFO streaming.PipeMapRed: R/W/S=3500000/0/0 in:1750000=3500000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:47,725 INFO streaming.PipeMapRed: R/W/S=3600000/0/0 in:1800000=3600000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:47,791 INFO streaming.PipeMapRed: R/W/S=3700000/0/0 in:1850000=3700000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:47,845 INFO streaming.PipeMapRed: R/W/S=3800000/0/0 in:1900000=3800000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:47,912 INFO streaming.PipeMapRed: R/W/S=3900000/0/0 in:1950000=3900000/2 [rec/s] out:0=0/2 [rec/s]
+2026-12-13 02:30:47,986 INFO streaming.PipeMapRed: Records R/W=3994575/1
+2026-12-13 02:30:47,989 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:30:47,990 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:30:47,990 INFO mapred.MapTask: Finished spill 8
+2026-12-13 02:30:47,990 INFO mapred.MapTask: (RESET) equator 64412442 kv 16103104(64412416) kvi 15099760(60399040)
+2026-12-13 02:30:47,990 INFO mapred.MapTask: Spilling map output
+2026-12-13 02:30:47,990 INFO mapred.MapTask: bufstart = 64412442; bufend = 65666622; bufvoid = 104857600
+2026-12-13 02:30:47,990 INFO mapred.MapTask: kvstart = 16103104(64412416); kvend = 15099764(60399056); length = 1003341/6553600
+2026-12-13 02:30:48,073 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\reducer.py]
+2026-12-13 02:30:48,078 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:48,079 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:48,079 INFO streaming.PipeMapRed: R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:48,079 INFO streaming.PipeMapRed: R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:48,080 INFO streaming.PipeMapRed: R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:48,166 INFO streaming.PipeMapRed: R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:48,229 INFO streaming.PipeMapRed: R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:48,269 INFO streaming.PipeMapRed: Records R/W=250836/1
+2026-12-13 02:30:48,272 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:30:48,273 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:30:48,274 INFO mapred.MapTask: Finished spill 9
+2026-12-13 02:30:48,287 INFO mapreduce.Job:  map 67% reduce 0%
+2026-12-13 02:30:48,288 INFO mapred.Merger: Merging 10 sorted segments
+2026-12-13 02:30:48,352 INFO mapred.Merger: Down to the last merge-pass, with 10 segments left of total size: 5273 bytes
+2026-12-13 02:30:48,352 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\reducer.py]
+2026-12-13 02:30:48,358 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:48,362 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:48,363 INFO streaming.PipeMapRed: R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:48,404 INFO streaming.PipeMapRed: Records R/W=490/1
+2026-12-13 02:30:48,407 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:30:48,408 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:30:48,418 INFO mapred.Task: Task:attempt_local1639380410_0001_m_000000_0 is done. And is in the process of committing
+2026-12-13 02:30:48,422 INFO mapred.LocalJobRunner: Records R/W=490/1 > sort
+2026-12-13 02:30:48,422 INFO mapred.Task: Task 'attempt_local1639380410_0001_m_000000_0' done.
+2026-12-13 02:30:48,427 INFO mapred.Task: Final Counters for attempt_local1639380410_0001_m_000000_0: Counters: 24
+	File System Counters
+		FILE: Number of bytes read=182066
+		FILE: Number of bytes written=740637
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=108606030
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=5
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=36202010
+		Map output records=36202010
+		Map output bytes=181010050
+		Map output materialized bytes=586
+		Input split bytes=144
+		Combine input records=36202500
+		Combine output records=539
+		Spilled Records=539
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=70
+		Total committed heap usage (bytes)=285212672
+	File Input Format Counters 
+		Bytes Read=108606030
+2026-12-13 02:30:48,427 INFO mapred.LocalJobRunner: Finishing task: attempt_local1639380410_0001_m_000000_0
+2026-12-13 02:30:48,428 INFO mapred.LocalJobRunner: map task executor complete.
+2026-12-13 02:30:48,429 INFO mapred.LocalJobRunner: Waiting for reduce tasks
+2026-12-13 02:30:48,429 INFO mapred.LocalJobRunner: Starting task: attempt_local1639380410_0001_r_000000_0
+2026-12-13 02:30:48,434 INFO output.FileOutputCommitter: File Output Committer Algorithm version is 2
+2026-12-13 02:30:48,434 INFO output.FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-13 02:30:48,435 INFO util.ProcfsBasedProcessTree: ProcfsBasedProcessTree currently is supported only on Linux.
+2026-12-13 02:30:48,459 INFO mapred.Task:  Using ResourceCalculatorProcessTree : org.apache.hadoop.yarn.util.WindowsBasedProcessTree@4dbe374d
+2026-12-13 02:30:48,463 INFO mapred.ReduceTask: Using ShuffleConsumerPlugin: org.apache.hadoop.mapreduce.task.reduce.Shuffle@bd30dce
+2026-12-13 02:30:48,464 WARN impl.MetricsSystemImpl: JobTracker metrics system already initialized!
+2026-12-13 02:30:48,477 INFO reduce.MergeManagerImpl: MergerManager: memoryLimit=334338464, maxSingleShuffleLimit=83584616, mergeThreshold=220663392, ioSortFactor=10, memToMemMergeOutputsThreshold=10
+2026-12-13 02:30:48,479 INFO reduce.EventFetcher: attempt_local1639380410_0001_r_000000_0 Thread started: EventFetcher for fetching Map Completion Events
+2026-12-13 02:30:48,501 INFO reduce.LocalFetcher: localfetcher#1 about to shuffle output of map attempt_local1639380410_0001_m_000000_0 decomp: 582 len: 586 to MEMORY
+2026-12-13 02:30:48,506 INFO reduce.InMemoryMapOutput: Read 582 bytes from map-output for attempt_local1639380410_0001_m_000000_0
+2026-12-13 02:30:48,507 INFO reduce.MergeManagerImpl: closeInMemoryFile -> map-output of size: 582, inMemoryMapOutputs.size() -> 1, commitMemory -> 0, usedMemory ->582
+2026-12-13 02:30:48,508 INFO reduce.EventFetcher: EventFetcher is interrupted.. Returning
+2026-12-13 02:30:48,509 INFO mapred.LocalJobRunner: 1 / 1 copied.
+2026-12-13 02:30:48,509 INFO reduce.MergeManagerImpl: finalMerge called with 1 in-memory map-outputs and 0 on-disk map-outputs
+2026-12-13 02:30:48,513 INFO mapred.Merger: Merging 1 sorted segments
+2026-12-13 02:30:48,513 INFO mapred.Merger: Down to the last merge-pass, with 1 segments left of total size: 577 bytes
+2026-12-13 02:30:48,515 INFO reduce.MergeManagerImpl: Merged 1 segments, 582 bytes to disk to satisfy reduce memory limit
+2026-12-13 02:30:48,515 INFO reduce.MergeManagerImpl: Merging 1 files, 586 bytes from disk
+2026-12-13 02:30:48,516 INFO reduce.MergeManagerImpl: Merging 0 segments, 0 bytes from memory into reduce
+2026-12-13 02:30:48,516 INFO mapred.Merger: Merging 1 sorted segments
+2026-12-13 02:30:48,517 INFO mapred.Merger: Down to the last merge-pass, with 1 segments left of total size: 577 bytes
+2026-12-13 02:30:48,517 INFO mapred.LocalJobRunner: 1 / 1 copied.
+2026-12-13 02:30:48,518 INFO streaming.PipeMapRed: PipeMapRed exec [C:\Users\Hp\AppData\Local\Programs\Python\Python311\python.exe, C:\Users\Hp\bda-final-project\mapreduce\reducer.py]
+2026-12-13 02:30:48,519 INFO Configuration.deprecation: mapred.job.tracker is deprecated. Instead, use mapreduce.jobtracker.address
+2026-12-13 02:30:48,519 INFO Configuration.deprecation: mapred.map.tasks is deprecated. Instead, use mapreduce.job.maps
+2026-12-13 02:30:48,554 INFO streaming.PipeMapRed: R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:48,555 INFO streaming.PipeMapRed: R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-13 02:30:48,569 INFO streaming.PipeMapRed: Records R/W=49/1
+2026-12-13 02:30:48,572 INFO streaming.PipeMapRed: MRErrorThread done
+2026-12-13 02:30:48,573 INFO streaming.PipeMapRed: mapRedFinished
+2026-12-13 02:30:48,615 INFO mapred.Task: Task:attempt_local1639380410_0001_r_000000_0 is done. And is in the process of committing
+2026-12-13 02:30:48,616 INFO mapred.LocalJobRunner: 1 / 1 copied.
+2026-12-13 02:30:48,616 INFO mapred.Task: Task attempt_local1639380410_0001_r_000000_0 is allowed to commit now
+2026-12-13 02:30:48,628 INFO output.FileOutputCommitter: Saved output of task 'attempt_local1639380410_0001_r_000000_0' to hdfs://localhost:9000/user/bigdata/us_accidents/results/mapreduce/state_counts_x5_s1
+2026-12-13 02:30:48,629 INFO mapred.LocalJobRunner: Records R/W=49/1 > reduce
+2026-12-13 02:30:48,629 INFO mapred.Task: Task 'attempt_local1639380410_0001_r_000000_0' done.
+2026-12-13 02:30:48,629 INFO mapred.Task: Final Counters for attempt_local1639380410_0001_r_000000_0: Counters: 30
+	File System Counters
+		FILE: Number of bytes read=183270
+		FILE: Number of bytes written=741223
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=108606030
+		HDFS: Number of bytes written=482
+		HDFS: Number of read operations=10
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=3
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=49
+		Reduce shuffle bytes=586
+		Reduce input records=49
+		Reduce output records=49
+		Spilled Records=49
+		Shuffled Maps =1
+		Failed Shuffles=0
+		Merged Map outputs=1
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=285212672
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Output Format Counters 
+		Bytes Written=482
+2026-12-13 02:30:48,629 INFO mapred.LocalJobRunner: Finishing task: attempt_local1639380410_0001_r_000000_0
+2026-12-13 02:30:48,630 INFO mapred.LocalJobRunner: reduce task executor complete.
+2026-12-13 02:30:49,299 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-13 02:30:49,300 INFO mapreduce.Job: Job job_local1639380410_0001 completed successfully
+2026-12-13 02:30:49,310 INFO mapreduce.Job: Counters: 36
+	File System Counters
+		FILE: Number of bytes read=365336
+		FILE: Number of bytes written=1481860
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=217212060
+		HDFS: Number of bytes written=482
+		HDFS: Number of read operations=15
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=4
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=36202010
+		Map output records=36202010
+		Map output bytes=181010050
+		Map output materialized bytes=586
+		Input split bytes=144
+		Combine input records=36202500
+		Combine output records=539
+		Reduce input groups=49
+		Reduce shuffle bytes=586
+		Reduce input records=49
+		Reduce output records=49
+		Spilled Records=588
+		Shuffled Maps =1
+		Failed Shuffles=0
+		Merged Map outputs=1
+		GC time elapsed (ms)=70
+		Total committed heap usage (bytes)=570425344
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=108606030
+	File Output Format Counters 
+		Bytes Written=482
+2026-12-13 02:30:49,310 INFO streaming.StreamJob: Output directory: /user/bigdata/us_accidents/results/mapreduce/state_counts_x5_s1

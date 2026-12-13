@@ -1,3 +1,5 @@
 *.csv
 *.zip
 .ipynb_checkpoints/
+mapreduce/state_input.txt
+mapreduce/inputs/
