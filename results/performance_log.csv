@@ -1,0 +1,19 @@
+timestamp,method,input_label,rows,map_tasks,combiner,seconds,result_matches_input
+2026-12-13T02:25:37,"MapReduce (Hadoop Streaming, local runner)",100pct,7240402,1,True,20.25,True
+2026-12-13T02:27:23,"MapReduce (Hadoop Streaming, local runner)",25pct,1810100,1,True,7.82,True
+2026-12-13T02:27:43,"MapReduce (Hadoop Streaming, local runner)",50pct,3620201,1,True,12.67,True
+2026-12-13T02:28:11,"MapReduce (Hadoop Streaming, local runner)",100pct,7240402,5,True,19.77,True
+2026-12-13T02:28:44,"MapReduce (Hadoop Streaming, local runner)",100pct,7240402,1,False,25.75,True
+2026-12-13T02:30:55,"MapReduce (Hadoop Streaming, local runner)",x5,36202010,1,True,82.54,True
+2026-12-13T02:37:41,Pandas (read_csv + value_counts),25pct,1810100,1,n/a,0.91,True
+2026-12-13T02:37:58,PySpark RDD (reduceByKey),25pct,1810100,local[*],n/a,5.55,True
+2026-12-13T02:38:00,PySpark DataFrame (groupBy.count),25pct,1810100,local[*],n/a,0.54,True
+2026-12-13T02:38:08,Pandas (read_csv + value_counts),50pct,3620201,1,n/a,1.81,True
+2026-12-13T02:38:33,PySpark RDD (reduceByKey),50pct,3620201,local[*],n/a,8.42,True
+2026-12-13T02:38:35,PySpark DataFrame (groupBy.count),50pct,3620201,local[*],n/a,0.72,True
+2026-12-13T02:38:49,Pandas (read_csv + value_counts),100pct,7240402,1,n/a,3.72,True
+2026-12-13T02:39:25,PySpark RDD (reduceByKey),100pct,7240402,local[*],n/a,11.81,True
+2026-12-13T02:39:27,PySpark DataFrame (groupBy.count),100pct,7240402,local[*],n/a,0.68,True
+2026-12-13T02:40:24,Pandas (read_csv + value_counts),x5,36202010,1,n/a,17.75,True
+2026-12-13T02:42:46,PySpark RDD (reduceByKey),x5,36202010,local[*],n/a,47.64,True
+2026-12-13T02:42:52,PySpark DataFrame (groupBy.count),x5,36202010,local[*],n/a,1.94,True
