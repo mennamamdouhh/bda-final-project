@@ -1,0 +1,42 @@
+Configured Capacity: 254667649024 (237.18 GB)
+Present Capacity: 91974348379 (85.66 GB)
+DFS Remaining: 88250945536 (82.19 GB)
+DFS Used: 3723402843 (3.47 GB)
+DFS Used%: 4.05%
+Replicated Blocks:
+	Under replicated blocks: 4
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 4
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 127.0.0.1:9866 (127.0.0.1)
+Hostname: 192.168.1.12
+Decommission Status : Normal
+Configured Capacity: 254667649024 (237.18 GB)
+DFS Used: 3723402843 (3.47 GB)
+Non DFS Used: 162693300645 (151.52 GB)
+DFS Remaining: 88250945536 (82.19 GB)
+DFS Used%: 1.46%
+DFS Remaining%: 34.65%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 1
+Last contact: Sun Dec 13 03:18:56 EET 2026
+Last Block Report: Sun Dec 13 00:25:49 EET 2026
+Num of Blocks: 102
+
+
