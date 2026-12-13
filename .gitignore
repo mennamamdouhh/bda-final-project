@@ -4,3 +4,4 @@
 mapreduce/state_input.txt
 mapreduce/inputs/
 !results/performance_log.csv
+!results/performance_log.csv
